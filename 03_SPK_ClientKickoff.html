@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+LESSON-META
+track: speaking_career
+title: "The Kickoff Call: Turn a Vague Brief into a Clear One"
+module: "Module 3"
+level: "B1+ to B2"
+speaking_focus: "Opening a client call, asking clarifying questions, checking understanding, summarising next steps"
+class_length: "60 minutes: Warm-up 5, Listen 8, Build 12, Practise 10, Call 15, Recap 5, Wrap-up 3, Check 2"
+theme: "The Speaking Studio: fixed design-studio identity (Swiss editorial), one-step-at-a-time layout for screen sharing"
+date: 2026-11-26
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Kickoff Call: Turn a Vague Brief into a Clear One | The Speaking Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #17171a;
+  --paper: #f6f4ef;
+  --cream: #ebe7dd;
+  --rule: #cfc9ba;
+  --accent: #2f4bff;
+  --accent2: #ff5a36;
+  --gold: #ffc233;
+  --highlight-vocab: #fde9a6;
+  --highlight-idiom: #cfdcff;
+  --highlight-express: #ffd8c2;
+  --correct: #1f8a55;
+  --wrong: #c2402f;
+  --light-correct: #def4e8;
+  --light-wrong: #fbe2dd;
+  --font-display: 'Familjen Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Figtree', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--paper); background-image: linear-gradient(var(--cream) 1px, transparent 1px), linear-gradient(90deg, var(--cream) 1px, transparent 1px); background-size: 48px 48px; background-position: -1px -1px; color: var(--ink); font-family: var(--font-body); font-size: 1.3rem; line-height: 1.6; padding-bottom: 7rem; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+.top { background: var(--ink); color: var(--paper); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; font-size: 1.1rem; display: flex; align-items: center; gap: 0.6rem; }
+.brand i { display: inline-block; width: 14px; height: 14px; background: var(--accent2); border-radius: 50%; box-shadow: 18px 0 0 var(--accent), 36px 0 0 var(--gold); margin-right: 38px; }
+.brand b { color: var(--gold); }
+.meta { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #c9c5b8; }
+
+.hero { position: relative; padding: 1.4rem 0 1rem; overflow: hidden; }
+.hero .copy { position: relative; z-index: 2; max-width: 760px; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 4.4vw, 3.1rem); line-height: 1.04; letter-spacing: -0.025em; }
+h1 span { color: var(--accent2); }
+.goal { margin-top: 0.6rem; font-size: 1.15rem; color: #3c3c42; max-width: 640px; }
+.poster { position: absolute; right: 12px; top: 6px; width: 300px; height: 300px; z-index: 1; transform: scale(0.62); transform-origin: top right; }
+.poster b { position: absolute; display: block; }
+.poster .c1 { width: 190px; height: 190px; border-radius: 50%; background: var(--accent); right: 0; top: 0; }
+.poster .c2 { width: 130px; height: 130px; background: var(--accent2); right: 120px; top: 130px; }
+.poster .c3 { width: 0; height: 0; border-left: 70px solid transparent; border-right: 70px solid transparent; border-bottom: 120px solid var(--gold); right: 10px; top: 170px; }
+.poster .c4 { width: 90px; height: 90px; border-radius: 50%; border: 14px solid var(--ink); right: 150px; top: 10px; }
+
+.mapcard { background: #fff; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); margin: 0 0 2rem; display: grid; grid-template-columns: repeat(8, 1fr); }
+.mapcard div { padding: 0.8rem 0.7rem; border-left: 3px solid var(--ink); text-align: center; }
+.mapcard div:first-child { border-left: none; }
+.mapcard .mn { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent2); }
+.mapcard .mt { font-family: var(--font-display); font-weight: 700; font-size: 1rem; line-height: 1.2; }
+.mapcard .mm { font-family: var(--font-mono); font-size: 0.78rem; color: #5b5b62; }
+
+.steps { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 3px solid var(--ink); }
+.steps ol { list-style: none; display: flex; max-width: 1100px; margin: 0 auto; }
+.steps li { flex: 1; }
+.stepbtn { width: 100%; border: none; background: transparent; cursor: pointer; font-family: var(--font-display); font-size: 1rem; font-weight: 600; padding: 0.7rem 0.2rem 0.6rem; color: #5b5b62; display: flex; flex-direction: column; align-items: center; gap: 0.05rem; }
+.stepbtn .n { font-family: var(--font-mono); font-size: 0.7rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 2px solid currentColor; display: inline-flex; align-items: center; justify-content: center; }
+.stepbtn.done { color: var(--ink); }
+.stepbtn.done .n { background: var(--ink); color: var(--gold); border-color: var(--ink); }
+.stepbtn.active { color: var(--accent); }
+.stepbtn.active .n { background: var(--accent); color: #fff; border-color: var(--accent); }
+#bar { height: 6px; background: var(--cream); }
+#barfill { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.4s ease; }
+button:focus-visible, summary:focus-visible, .hl:focus-visible, input:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+
+.panel { display: none; padding: 1.4rem 0 1rem; }
+.panel.active { display: block; animation: fade 0.3s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.stephead { display: flex; align-items: flex-end; gap: 1.4rem; margin-bottom: 1rem; }
+.bignum { font-family: var(--font-display); font-weight: 700; font-size: clamp(4rem, 8vw, 6rem); line-height: 0.8; color: transparent; -webkit-text-stroke: 3px var(--ink); letter-spacing: -0.04em; }
+.stephead .kicker { margin-bottom: 0.5rem; }
+.kicker { display: inline-flex; gap: 0.7rem; align-items: center; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--ink); color: var(--gold); padding: 0.25rem 0.7rem; }
+.kicker em { font-style: normal; color: #fff; opacity: 0.8; }
+h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.08; letter-spacing: -0.015em; }
+h2::after { content: ""; display: block; width: 72px; height: 8px; background: var(--accent2); margin-top: 0.6rem; }
+.lead { font-size: 1.2rem; color: #3c3c42; margin-bottom: 1.4rem; max-width: 840px; }
+.card { background: #fff; border: 3px solid var(--ink); padding: 1.3rem 1.5rem; margin-bottom: 1.3rem; box-shadow: 8px 8px 0 var(--cream); }
+.bigq { font-family: var(--font-display); font-size: clamp(1.6rem, 3.6vw, 2.5rem); font-weight: 600; line-height: 1.2; }
+.qcard { border-left: 14px solid var(--accent); min-height: 150px; display: flex; align-items: center; }
+.btn { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; background: var(--ink); color: #fff; border: 3px solid var(--ink); padding: 0.7rem 1.4rem; cursor: pointer; transition: transform 0.1s; }
+.btn:hover { background: var(--accent); border-color: var(--accent); }
+.btn:active { transform: translateY(2px); }
+.btn.alt { background: #fff; color: var(--ink); }
+.btn.alt:hover { background: var(--cream); color: var(--ink); border-color: var(--ink); }
+.btn:disabled { opacity: 0.35; cursor: default; }
+.row { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.counter { font-family: var(--font-mono); font-size: 0.85rem; color: #5b5b62; }
+.sub { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; margin: 2.2rem 0 0.8rem; display: flex; align-items: center; gap: 0.7rem; }
+.sub::before { content: attr(data-n); font-family: var(--font-mono); font-size: 0.8rem; background: var(--accent2); color: #fff; padding: 0.2rem 0.55rem; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 1.1rem; font-size: 0.95rem; margin-bottom: 1.2rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.sw { width: 18px; height: 18px; border: 2px solid var(--ink); display: inline-block; }
+.script .line { display: grid; grid-template-columns: 170px 1fr; gap: 1.2rem; padding: 1rem 0; border-top: 2px dashed var(--rule); }
+.script .line:first-child { border-top: none; }
+.lbl { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--accent2); align-self: start; padding: 0.3rem 0.6rem; margin-top: 0.3rem; text-align: center; }
+.line:nth-child(2) .lbl { background: var(--accent); } .line:nth-child(3) .lbl { background: var(--ink); } .line:nth-child(4) .lbl { background: var(--correct); }
+.line p { font-size: 1.35rem; line-height: 1.7; }
+.short { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: 8px 8px 0 var(--accent); }
+.short .tagline { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+.short p { font-size: 1.35rem; }
+.hl { padding: 0.05em 0.25em; font-weight: 700; cursor: help; border-bottom: 3px solid var(--ink); color: var(--ink); }
+.hl-v { background: var(--highlight-vocab); } .hl-i { background: var(--highlight-idiom); } .hl-e { background: var(--highlight-express); }
+#tooltip { position: fixed; display: none; z-index: 999; max-width: 340px; pointer-events: none; background: var(--ink); color: #fff; font-size: 1rem; line-height: 1.4; padding: 0.75rem 1rem; box-shadow: 0 6px 18px rgba(0,0,0,0.3); border-top: 4px solid var(--gold); }
+#tooltip .tc { display: block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.25rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.chip { background: #fff; border: 3px solid var(--ink); padding: 0.55rem 1.1rem; text-align: center; cursor: pointer; font-family: inherit; color: var(--ink); min-width: 150px; transition: background 0.15s; position: relative; }
+.chip b { display: block; font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.04em; font-weight: 600; }
+.chip b u { text-decoration: none; color: var(--accent2); font-weight: 800; }
+.chip small { font-family: var(--font-mono); font-size: 0.72rem; color: #5b5b62; }
+.chip.said { background: var(--light-correct); border-color: var(--correct); }
+.chip.said::after { content: "\2713"; position: absolute; top: 2px; right: 8px; color: var(--correct); font-weight: 800; }
+.frame, .qf { padding: 1rem 0; border-top: 2px dashed var(--rule); }
+.frame:first-child, .qf:first-child { border-top: none; }
+.frame .f { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; line-height: 1.35; }
+.qf .f { font-size: 1.25rem; font-weight: 600; }
+.reveal { margin-top: 0.5rem; }
+.reveal summary { cursor: pointer; display: inline-block; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600; color: var(--accent); padding: 0.2rem 0; }
+.reveal .ans { margin-top: 0.4rem; padding: 0.7rem 1rem; background: var(--highlight-vocab); font-size: 1.2rem; border-left: 6px solid var(--gold); }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.vcard { background: #fff; border: 3px solid var(--ink); border-top-width: 10px; padding: 0.9rem 1.1rem; }
+.vcard.v { border-top-color: var(--gold); } .vcard.i { border-top-color: var(--accent); } .vcard.e { border-top-color: var(--accent2); }
+.vt { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
+.vp { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: #5b5b62; margin-bottom: 0.3rem; }
+.vd { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.vx { font-size: 1.02rem; font-style: italic; color: #3c3c42; }
+.group { font-family: var(--font-display); font-size: 1.25rem; margin: 1.4rem 0 0.7rem; }
+.checklist { list-style: none; }
+.checklist li { margin-bottom: 0.8rem; }
+.checklist label { display: flex; gap: 0.9rem; align-items: flex-start; cursor: pointer; font-size: 1.25rem; }
+.checklist input { appearance: none; -webkit-appearance: none; width: 1.8rem; height: 1.8rem; border: 3px solid var(--ink); background: #fff; margin-top: 0.1rem; flex: 0 0 auto; display: grid; place-content: center; cursor: pointer; }
+.checklist input::after { content: "\2713"; font-weight: 800; color: #fff; transform: scale(0); transition: transform 0.12s; }
+.checklist input:checked { background: var(--accent); border-color: var(--accent); }
+.checklist input:checked::after { transform: scale(1); }
+.checklist .s { display: block; font-size: 0.95rem; color: #5b5b62; font-family: var(--font-mono); }
+.banner { display: none; background: var(--correct); color: #fff; font-family: var(--font-display); font-weight: 700; padding: 0.7rem 1.2rem; margin-top: 0.8rem; font-size: 1.15rem; }
+.banner.show { display: block; animation: fade 0.3s ease; }
+.rtabs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.rtab { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; background: #fff; border: 3px solid var(--ink); padding: 0.6rem 1.2rem; cursor: pointer; color: var(--ink); }
+.rtab small { display: block; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; opacity: 0.7; }
+.rtab.active { background: var(--ink); color: var(--gold); }
+.rpanel { display: none; } .rpanel.active { display: block; animation: fade 0.25s ease; }
+.rprompt { font-family: var(--font-display); font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 600; line-height: 1.2; margin-bottom: 1rem; }
+
+.win { border: 3px solid var(--ink); background: #fff; box-shadow: 8px 8px 0 var(--ink); margin-bottom: 1rem; }
+.winbar { display: flex; align-items: center; gap: 0.5rem; background: var(--ink); color: #fff; padding: 0.55rem 1rem; font-family: var(--font-mono); font-size: 0.8rem; }
+.winbar i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.winbar i:nth-child(1) { background: var(--accent2); } .winbar i:nth-child(2) { background: var(--gold); } .winbar i:nth-child(3) { background: #3ddc84; }
+.winbar span { margin-left: auto; display: flex; align-items: center; gap: 0.4rem; }
+.winbar span::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #3ddc84; }
+.winbody { padding: 1.2rem 1.4rem; min-height: 230px; background: var(--paper); }
+.partbar { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.8rem; }
+.chat { display: flex; flex-direction: column; gap: 1rem; }
+.bubble { display: flex; gap: 0.9rem; align-items: flex-start; }
+.avatar { flex: 0 0 auto; width: 54px; height: 54px; border-radius: 50%; background: var(--accent2); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; border: 3px solid var(--ink); }
+.btext { background: #fff; border: 3px solid var(--ink); padding: 0.9rem 1.2rem; font-size: 1.35rem; line-height: 1.5; max-width: 88%; position: relative; }
+.btext .who { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent2); display: block; margin-bottom: 0.2rem; }
+.bubble.follow .btext { background: var(--highlight-idiom); }
+.bubble.me { flex-direction: row-reverse; } .bubble.me .avatar { background: var(--accent); }
+.bubble.me .btext { background: var(--highlight-vocab); }
+.yourturn { align-self: flex-end; font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 0.5rem 1rem; display: flex; gap: 0.5rem; align-items: center; animation: pulse 1.8s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(47,75,255,0.5); } 50% { box-shadow: 0 0 0 10px rgba(47,75,255,0); } }
+.hintbox { background: var(--highlight-vocab); border: 3px dashed var(--ink); padding: 0.8rem 1.1rem; font-size: 1.15rem; margin-bottom: 1rem; display: none; }
+.askgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.8rem; margin-bottom: 1rem; }
+.askbtn { text-align: left; background: #fff; border: 3px solid var(--ink); padding: 0.9rem 1.1rem; font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; cursor: pointer; color: var(--ink); }
+.askbtn:hover { background: var(--cream); }
+.askbtn.used { background: var(--light-correct); border-color: var(--correct); }
+.goals { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.goal-btn { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; background: #fff; border: 3px solid var(--ink); padding: 0.6rem 1.1rem; cursor: pointer; color: var(--ink); }
+.goal-btn.on { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+.qblock { background: #fff; border: 3px solid var(--ink); padding: 1.1rem 1.3rem; margin-bottom: 1.1rem; }
+.qblock.answered-correct { border-color: var(--correct); } .qblock.answered-wrong { border-color: var(--wrong); }
+.qtext { font-weight: 700; font-size: 1.25rem; margin-bottom: 0.8rem; display: flex; gap: 0.8rem; }
+.qn { font-family: var(--font-mono); background: var(--ink); color: var(--gold); width: 2rem; height: 2rem; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; font-size: 0.9rem; }
+.opt-btn { display: flex; gap: 0.8rem; align-items: baseline; width: 100%; text-align: left; cursor: pointer; padding: 0.7rem 1rem; margin-bottom: 0.55rem; background: var(--paper); border: 2px solid var(--rule); font-family: var(--font-body); font-size: 1.12rem; color: inherit; }
+.opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #fff; }
+.opt-letter { font-family: var(--font-mono); font-weight: 700; }
+.opt-btn:disabled { cursor: default; }
+.opt-btn.correct { background: var(--light-correct); border-color: var(--correct); font-weight: 700; }
+.opt-btn.wrong { background: var(--light-wrong); border-color: var(--wrong); font-weight: 700; }
+.opt-btn.reveal-correct { background: var(--light-correct); border-color: var(--correct); }
+.feedback { display: none; margin-top: 0.5rem; padding: 0.7rem 1rem; font-size: 1.05rem; }
+.feedback.show { display: block; } .feedback.correct { background: var(--light-correct); } .feedback.wrong { background: var(--light-wrong); }
+#score-bar { display: none; text-align: center; background: var(--ink); color: #fff; padding: 1.6rem; margin-top: 1.4rem; border-top: 8px solid var(--gold); }
+#score-bar.show { display: block; }
+#score-num { font-family: var(--font-display); font-size: 3.4rem; color: var(--gold); line-height: 1.1; }
+#score-title { font-family: var(--font-display); font-size: 1.6rem; }
+#score-msg { margin: 0.4rem 0 1rem; font-size: 1.05rem; color: #dcd8cb; }
+.nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--paper); border-top: 3px solid var(--ink); }
+.nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; padding-bottom: 0.8rem; gap: 1rem; }
+.nav .where { font-family: var(--font-mono); font-size: 0.85rem; color: #5b5b62; text-align: center; }
+body.compact .hero { display: none; }
+body.compact .top .meta { display: none; }
+@media (max-width: 900px) { .poster { display: none; } .mapcard { grid-template-columns: repeat(4, 1fr); } .mapcard div:nth-child(5) { border-left: none; } .mapcard div:nth-child(n+5) { border-top: 3px solid var(--ink); } }
+@media (max-width: 600px) {
+  body { font-size: 1.1rem; }
+  .wrap { padding: 0 16px; }
+  .stepbtn { font-size: 0.6rem; } .stepbtn .n { width: 1.4rem; height: 1.4rem; font-size: 0.6rem; }
+  .script .line { grid-template-columns: 1fr; gap: 0.2rem; }
+  .btext { max-width: 100%; }
+  .bignum { font-size: 3.5rem; -webkit-text-stroke-width: 2px; }
+  .nav .where { display: none; }
+  .brand i { display: none; }
+}
+
+</style>
+</head>
+<body>
+
+<div id="tooltip" role="tooltip"></div>
+<div class="top"><div class="wrap"><span class="brand"><i></i>The Speaking <b>Studio</b></span><span class="meta">Module 3 &middot; Lesson 03 &middot; B1+ to B2 &middot; 60 min</span></div></div>
+<header class="wrap hero">
+  <div class="poster" aria-hidden="true"><b class="c1"></b><b class="c2"></b><b class="c3"></b><b class="c4"></b></div>
+  <div class="copy">
+    <p class="eyebrow">Client calls</p>
+    <h1>The Kickoff Call: <span>Turn a Vague Brief into a Clear One</span></h1>
+    <p class="goal">By the end of this hour you will open a client call, ask questions until the brief is clear and close the call with a summary and next steps.</p>
+  </div>
+</header>
+<nav class="steps" aria-label="Lesson steps"><ol><li><button type="button" class="stepbtn"><span class="n">1</span>Warm-up</button></li><li><button type="button" class="stepbtn"><span class="n">2</span>Listen</button></li><li><button type="button" class="stepbtn"><span class="n">3</span>Build</button></li><li><button type="button" class="stepbtn"><span class="n">4</span>Practise</button></li><li><button type="button" class="stepbtn"><span class="n">5</span>Call</button></li><li><button type="button" class="stepbtn"><span class="n">6</span>Recap</button></li><li><button type="button" class="stepbtn"><span class="n">7</span>Wrap-up</button></li><li><button type="button" class="stepbtn"><span class="n">8</span>Check</button></li></ol><div id="bar"><div id="barfill"></div></div></nav>
+<main class="wrap">
+
+<section class="panel" id="p1">
+  <div class="stephead"><span class="bignum">01</span><div><span class="kicker">Step 1 &middot; Warm-up <em>about 5 min</em></span><h2>Let's start talking</h2></div></div><p class="lead">Answer each question out loud. Speak for as long as you like. There is no right or wrong answer.</p>
+  <div class="card qcard"><p class="bigq" id="warm-q"></p></div>
+  <div class="row"><button type="button" class="btn alt" id="warm-prev">Previous</button><button type="button" class="btn" id="warm-next">Next question</button><span class="counter" id="warm-count"></span></div>
+</section>
+
+<section class="panel" id="p2">
+  <div class="stephead"><span class="bignum">02</span><div><span class="kicker">Step 2 &middot; Listen <em>about 8 min</em></span><h2>A model kickoff call</h2></div></div><p class="lead">Read this aloud, or listen as it is read to you. Notice the four parts of a good kickoff. Hover over, or tab to, any highlighted phrase for its meaning.</p>
+  <div class="legend"><span><i class="sw" style="background:var(--highlight-vocab)"></i>Vocabulary</span><span><i class="sw" style="background:var(--highlight-idiom)"></i>Set phrase</span><span><i class="sw" style="background:var(--highlight-express)"></i>Useful expression</span></div>
+  <div class="card script"><div class="line"><div class="lbl">Opening</div><p>Thank you for the time today. I would like to <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="kick off" data-def="To start a meeting, a project or an event.">kick off</span> by asking a few questions, so that we can <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="get on the same page" data-def="To make sure everyone understands and agrees on the same things.">get on the same page</span> about the project.</p></div><div class="line"><div class="lbl">Clarifying</div><p><span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="Could you tell me more about...?" data-def="A polite way to ask for more detail.">Could you tell me more about</span> your <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="audience" data-def="The group of people a design or message is made for.">audience</span>? That will help me choose the right style. And <span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="What does success look like for you?" data-def="Asks the client about their real goal.">what does success look like for you</span>?</p></div><div class="line"><div class="lbl">Checking</div><p><span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="Just to make sure I understand, ..." data-def="Checks that you understood correctly before you continue.">Just to make sure I understand,</span> you want a friendlier look, and the <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="scope" data-def="Everything a project includes, and what it does not include.">scope</span> is the logo, the colours and the website. However, we still need to <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="nail down" data-def="To decide or confirm a detail exactly.">nail down</span> the <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="budget" data-def="The amount of money available for a project.">budget</span> and the <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="deadline" data-def="The date by which something must be finished.">deadline</span>.</p></div><div class="line"><div class="lbl">Next steps</div><p><span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="Let me summarise..." data-def="Introduces a short recap of what was said or agreed.">Let me summarise</span>: I will send two concepts next week, and after that you will <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="sign off on" data-def="To give final approval to something.">sign off on</span> one direction.</p></div></div>
+  <h3 class="sub" data-n="A">Now say it yourself</h3>
+  <p class="lead">Read the model again, changing the details so it sounds like your own project. Then try the shorter version below.</p>
+  <div class="card short"><p class="tagline">The quick version</p><p>Thank you for the time today. Could you tell me more about your audience? Just to make sure I understand, you want a friendlier look for the brand. If so, I will send two concepts next week, and then you can choose one direction.</p></div>
+  <h3 class="sub" data-n="B">Notice the language</h3>
+  <div class="card"><div class="qf"><div class="f">Which phrase asks for more detail politely?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Could you tell me more about...</div></details></div><div class="qf"><div class="f">Which phrase checks that you understood the client?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Just to make sure I understand, ...</div></details></div><div class="qf"><div class="f">Which phrase asks about the client's real goal?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">What does success look like for you?</div></details></div><div class="qf"><div class="f">Which phrase starts a recap at the end of the call?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Let me summarise...</div></details></div></div>
+</section>
+
+<section class="panel" id="p3">
+  <div class="stephead"><span class="bignum">03</span><div><span class="kicker">Step 3 &middot; Build <em>about 12 min</em></span><h2>Make the language yours</h2></div></div><p class="lead">Four short activities. Say every answer out loud. Open an example only if you need an idea.</p>
+  <h3 class="sub" data-n="A">Finish the sentences</h3>
+  <div class="card"><div class="frame"><div class="f">Thank you for the time today. I would like to kick off by ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Thank you for the time today. I would like to kick off by asking a few questions about the project.</div></details></div><div class="frame"><div class="f">Could you tell me more about ______?</div><details class="reveal"><summary>Show an example</summary><div class="ans">Could you tell me more about your audience and what they care about?</div></details></div><div class="frame"><div class="f">What does success look like for ______?</div><details class="reveal"><summary>Show an example</summary><div class="ans">What does success look like for you, six months after the launch?</div></details></div><div class="frame"><div class="f">Just to make sure I understand, you want ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Just to make sure I understand, you want a friendlier look for the brand.</div></details></div><div class="frame"><div class="f">We still need to nail down ______ and ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">We still need to nail down the budget and the deadline.</div></details></div><div class="frame"><div class="f">Is there anything you want to keep outside the scope, such as ______?</div><details class="reveal"><summary>Show an example</summary><div class="ans">Is there anything you want to keep outside the scope, such as printing or photography?</div></details></div><div class="frame"><div class="f">Let me summarise: I will ______, and you will ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Let me summarise: I will send two concepts, and you will give me feedback.</div></details></div><div class="frame"><div class="f">Once you sign off on ______, I will ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Once you sign off on the direction, I will prepare the final files.</div></details></div></div>
+  <h3 class="sub" data-n="B">Quick-fire: one question each</h3>
+  <div class="card"><div class="qf"><div class="f">The client says: “We want something modern.” Ask what modern means to them.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">When you say modern, what do you have in mind?</div></details></div><div class="qf"><div class="f">The client says: “We need it soon.” Ask for a date.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">Could you tell me the exact deadline?</div></details></div><div class="qf"><div class="f">The client says: “It should appeal to everyone.” Ask about the audience.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">Who is the main audience, if you had to choose one?</div></details></div><div class="qf"><div class="f">The client says: “We have a small budget.” Ask for a figure.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">What budget do you have in mind for this project?</div></details></div><div class="qf"><div class="f">The client says: “We want to look like our competitors, but better.” Ask who they are.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">Which competitors do you admire, and what do you like about them?</div></details></div><div class="qf"><div class="f">Check that you understood: the client wants a new logo and a new website.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">Just to make sure I understand, you need a new logo and a new website, correct?</div></details></div><div class="qf"><div class="f">Ask who will approve the final design.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">Who will sign off on the final design?</div></details></div><div class="qf"><div class="f">Ask what you have to send first.</div><details class="reveal"><summary>Show an idea</summary><div class="ans">What should I send you first, and when?</div></details></div></div>
+  <h3 class="sub" data-n="C">Say these words clearly</h3>
+  <p class="lead">The capital letters show the strong syllable. Say each word twice, then click it to mark it as done.</p>
+  <div class="chips"><button type="button" class="chip" aria-label="audience, mark as practised"><b><u>AU</u>-di-ence</b><small>audience</small></button><button type="button" class="chip" aria-label="budget, mark as practised"><b><u>BUD</u>-get</b><small>budget</small></button><button type="button" class="chip" aria-label="deadline, mark as practised"><b><u>DEAD</u>-line</b><small>deadline</small></button><button type="button" class="chip" aria-label="objective, mark as practised"><b>ob-<u>JEC</u>-tive</b><small>objective</small></button><button type="button" class="chip" aria-label="requirements, mark as practised"><b>re-<u>QUIRE</u>-ments</b><small>requirements</small></button><button type="button" class="chip" aria-label="summarise, mark as practised"><b><u>SUM</u>-ma-rise</b><small>summarise</small></button><button type="button" class="chip" aria-label="approval, mark as practised"><b>ap-<u>PROO</u>-val</b><small>approval</small></button><button type="button" class="chip" aria-label="milestone, mark as practised"><b><u>MILE</u>-stone</b><small>milestone</small></button><button type="button" class="chip" aria-label="success, mark as practised"><b>suc-<u>CESS</u></b><small>success</small></button><button type="button" class="chip" aria-label="competitor, mark as practised"><b>com-<u>PE</u>-ti-tor</b><small>competitor</small></button></div>
+  <h3 class="sub" data-n="D">Key phrases</h3>
+  <details class="reveal"><summary>Open the phrase cards (a reminder of meanings)</summary><h3 class="group">Vocabulary</h3><div class="vgrid"><div class="vcard v"><div class="vt">audience</div><div class="vp">noun</div><div class="vd">The group of people a design or message is made for.</div><div class="vx">The <strong>audience</strong> is mostly young families.</div></div><div class="vcard v"><div class="vt">budget</div><div class="vp">noun</div><div class="vd">The amount of money available for a project.</div><div class="vx">We have a small <strong>budget</strong> for this campaign.</div></div><div class="vcard v"><div class="vt">scope</div><div class="vp">noun</div><div class="vd">Everything a project includes, and what it does not include.</div><div class="vx">Printing is outside the <strong>scope</strong> of this project.</div></div><div class="vcard v"><div class="vt">deadline</div><div class="vp">noun</div><div class="vd">The date by which something must be finished.</div><div class="vx">The <strong>deadline</strong> is the first of March.</div></div></div><h3 class="group">Set Phrases</h3><div class="vgrid"><div class="vcard i"><div class="vt">kick off</div><div class="vp">phrasal verb</div><div class="vd">To start a meeting, a project or an event.</div><div class="vx">Let's <strong>kick off</strong> with a quick introduction.</div></div><div class="vcard i"><div class="vt">get on the same page</div><div class="vp">set phrase</div><div class="vd">To make sure everyone understands and agrees on the same things.</div><div class="vx">Before we start, let's <strong>get on the same page</strong> about the goals.</div></div><div class="vcard i"><div class="vt">nail down</div><div class="vp">phrasal verb</div><div class="vd">To decide or confirm a detail exactly.</div><div class="vx">We still need to <strong>nail down</strong> the delivery date.</div></div><div class="vcard i"><div class="vt">sign off on</div><div class="vp">phrasal verb</div><div class="vd">To give final approval to something.</div><div class="vx">Who will <strong>sign off on</strong> the final design?</div></div></div><h3 class="group">Useful Expressions</h3><div class="vgrid"><div class="vcard e"><div class="vt">Could you tell me more about...?</div><div class="vp">expression</div><div class="vd">A polite way to ask for more detail.</div><div class="vx"><strong>Could you tell me more about</strong> your customers?</div></div><div class="vcard e"><div class="vt">Just to make sure I understand, ...</div><div class="vp">expression</div><div class="vd">Checks that you understood correctly before you continue.</div><div class="vx"><strong>Just to make sure I understand,</strong> you need three versions?</div></div><div class="vcard e"><div class="vt">Let me summarise...</div><div class="vp">expression</div><div class="vd">Introduces a short recap of what was said or agreed.</div><div class="vx"><strong>Let me summarise</strong> what we agreed today.</div></div><div class="vcard e"><div class="vt">What does success look like for you?</div><div class="vp">expression</div><div class="vd">Asks the client about their real goal.</div><div class="vx">Finally, <strong>what does success look like for you</strong> after launch?</div></div></div></details>
+</section>
+
+<section class="panel" id="p4">
+  <div class="stephead"><span class="bignum">04</span><div><span class="kicker">Step 4 &middot; Practise <em>about 10 min</em></span><h2>Practise the three moments</h2></div></div><p class="lead">Now it is your turn. Speak without stopping to write. Tick each point when you have said it. Move through the three rounds.</p>
+  <div class="rtabs"><button type="button" class="rtab active">Round 1<small>Open the call</small></button><button type="button" class="rtab">Round 2<small>Clarify the brief</small></button><button type="button" class="rtab">Round 3<small>Close the call</small></button></div>
+  <div class="rpanel active"><p class="rprompt">Open a kickoff call with a new client. Greet them, thank them and explain what the call is for.</p><div class="card"><ul class="checklist" id="rl0" data-check="rc0" data-banner="rb0"><li><label><input type="checkbox"><span><b>Greet and thank</b><span class="s">Thank you for the time today. / It is great to meet you.</span></span></label></li><li><label><input type="checkbox"><span><b>Introduce yourself</b><span class="s">I'm Rafael, a graphic designer with ...</span></span></label></li><li><label><input type="checkbox"><span><b>Say the purpose</b><span class="s">I would like to kick off by ...</span></span></label></li><li><label><input type="checkbox"><span><b>Preview the agenda</b><span class="s">First, ... Then, ... Finally, ...</span></span></label></li></ul></div><p class="counter" id="rc0"></p><div class="banner" id="rb0">All points covered. Well done!</div></div><div class="rpanel"><p class="rprompt">A client says: “We need a fresh, modern look for our brand.” Ask questions until the brief is clear.</p><div class="card"><ul class="checklist" id="rl1" data-check="rc1" data-banner="rb1"><li><label><input type="checkbox"><span><b>The audience</b><span class="s">Could you tell me more about ...?</span></span></label></li><li><label><input type="checkbox"><span><b>The goal</b><span class="s">What does success look like for you?</span></span></label></li><li><label><input type="checkbox"><span><b>The budget</b><span class="s">What budget do you have in mind?</span></span></label></li><li><label><input type="checkbox"><span><b>The deadline</b><span class="s">Could you tell me the exact deadline?</span></span></label></li></ul></div><p class="counter" id="rc1"></p><div class="banner" id="rb1">All points covered. Well done!</div></div><div class="rpanel"><p class="rprompt">End the call. Check that you understood, summarise and agree the next steps.</p><div class="card"><ul class="checklist" id="rl2" data-check="rc2" data-banner="rb2"><li><label><input type="checkbox"><span><b>Check understanding</b><span class="s">Just to make sure I understand, ...</span></span></label></li><li><label><input type="checkbox"><span><b>Summarise</b><span class="s">Let me summarise. ...</span></span></label></li><li><label><input type="checkbox"><span><b>Next steps and dates</b><span class="s">I will send ... by ..., and then you will ...</span></span></label></li><li><label><input type="checkbox"><span><b>Thank the client</b><span class="s">Thank you again. I'm looking forward to ...</span></span></label></li></ul></div><p class="counter" id="rc2"></p><div class="banner" id="rb2">All points covered. Well done!</div></div>
+</section>
+
+<section class="panel" id="p5">
+  <div class="stephead"><span class="bignum">05</span><div><span class="kicker">Step 5 &middot; Call <em>about 15 min</em></span><h2>A kickoff call with a new client</h2></div></div><p class="lead">Priya is a marketing manager at Greenfield Dental, a fictional clinic. Her brief is vague on purpose. Ask questions out loud until it becomes clear. Click “Need a question idea?” when you are stuck, then “Priya answers” to hear her reply.</p>
+  <div class="win">
+    <div class="winbar"><i></i><i></i><i></i><span>Greenfield Dental · kickoff call</span></div>
+    <div class="winbody"><div class="partbar" id="partbar">Ready when you are</div><div class="chat" id="chat" aria-live="polite"></div></div>
+  </div>
+  <div class="hintbox" id="hint"></div>
+  <div class="row"><button type="button" class="btn" id="call-start">Start the call</button></div>
+  <div class="row" id="call-controls" style="display:none"><button type="button" class="btn alt" id="call-hint">Need a question idea?</button><button type="button" class="btn alt" id="call-follow">Priya answers</button><button type="button" class="btn" id="call-next">Next question</button><button type="button" class="btn alt" id="call-again">Start again</button><span class="counter" id="call-count"></span></div>
+</section>
+
+<section class="panel" id="p6">
+  <div class="stephead"><span class="bignum">06</span><div><span class="kicker">Step 6 &middot; Recap <em>about 5 min</em></span><h2>Close the call</h2></div></div><p class="lead">At the end of a call, clients often ask you to sum up. Click a question, answer it out loud in your own words, then open the model answer to compare.</p>
+  <div class="askgrid"><button type="button" class="askbtn">Can you summarise what we have agreed?</button><button type="button" class="askbtn">What do you need from us to get started?</button><button type="button" class="askbtn">When will we see the first ideas?</button><button type="button" class="askbtn">Could anything delay the project?</button></div>
+  <div class="win"><div class="winbar"><i></i><i></i><i></i><span>Greenfield Dental · kickoff call</span></div><div class="winbody"><div class="chat" id="achat" aria-live="polite"></div></div></div>
+  <p class="lead">Now try one more: give a one-sentence summary of the whole project, starting with “Let me summarise ...”.</p>
+</section>
+
+<section class="panel" id="p7">
+  <div class="stephead"><span class="bignum">07</span><div><span class="kicker">Step 7 &middot; Wrap-up <em>about 3 min</em></span><h2>Say it again, better</h2></div></div><p class="lead">Tick what you did well today. Then open a kickoff call one last time, as clearly and confidently as you can.</p>
+  <div class="card"><ul class="checklist" id="check-list" data-check="check-count"><li><label><input type="checkbox"><span>I asked open questions, not only yes or no questions.</span></label></li><li><label><input type="checkbox"><span>I asked about the audience, the budget and the deadline.</span></label></li><li><label><input type="checkbox"><span>I checked my understanding with a full sentence.</span></label></li><li><label><input type="checkbox"><span>I used at least five phrases from this lesson.</span></label></li><li><label><input type="checkbox"><span>I summarised the next steps clearly.</span></label></li><li><label><input type="checkbox"><span>I stayed polite when the client was vague.</span></label></li></ul></div>
+  <p class="counter" id="check-count"></p>
+</section>
+
+<section class="panel" id="p8">
+  <div class="stephead"><span class="bignum">08</span><div><span class="kicker">Step 8 &middot; Check <em>about 2 min</em></span><h2>Quick check: choose the best reply</h2></div></div><p class="lead">Eight short questions about the language of today's lesson. Every answer comes with an explanation.</p>
+  <div class="qblock" id="q1"><p class="qtext"><span class="qn">1</span>The client says, “We want something modern.” What do you ask?</p>
+<button type="button" class="opt-btn" data-q="q1" data-letter="A" data-correct="false" data-expl="It assumes the meaning and asks nothing."><span class="opt-letter">A</span><span class="opt-text">Modern is easy, I will do it modern for you now.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="B" data-correct="false" data-expl="It is rude and has a grammar error (“Why you want”)."><span class="opt-letter">B</span><span class="opt-text">Why you want this? Modern is not a good idea, no.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="C" data-correct="false" data-expl="It sounds as if you do not know basic English."><span class="opt-letter">C</span><span class="opt-text">What is modern? I do not understand this word.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="D" data-correct="true" data-expl="Correct: it asks the client to describe the idea in their own words."><span class="opt-letter">D</span><span class="opt-text">When you say modern, what do you have in mind?</span></button>
+<div class="feedback" id="fb-q1" role="status"></div></div>
+<div class="qblock" id="q2"><p class="qtext"><span class="qn">2</span>How do you check that you understood the brief?</p>
+<button type="button" class="opt-btn" data-q="q2" data-letter="A" data-correct="true" data-expl="Correct: it repeats the request politely so the client can confirm it."><span class="opt-letter">A</span><span class="opt-text">Just to make sure I understand, you want a new logo.</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="B" data-correct="false" data-expl="It ends the call without checking anything."><span class="opt-letter">B</span><span class="opt-text">I understand all, so we can finish this call now.</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="C" data-correct="false" data-expl="It sounds unsure and confuses the client."><span class="opt-letter">C</span><span class="opt-text">You want a new logo, I think so, maybe you said it, yes?</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="D" data-correct="false" data-expl="It admits you were not listening."><span class="opt-letter">D</span><span class="opt-text">Tell me again, I did not listen in the last part.</span></button>
+<div class="feedback" id="fb-q2" role="status"></div></div>
+<div class="qblock" id="q3"><p class="qtext"><span class="qn">3</span>Which question asks about the audience politely?</p>
+<button type="button" class="opt-btn" data-q="q3" data-letter="A" data-correct="false" data-expl="It sounds abrupt and “say me” is incorrect."><span class="opt-letter">A</span><span class="opt-text">Your audience, who is it? Please say me this now.</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="B" data-correct="false" data-expl="It sounds like an order."><span class="opt-letter">B</span><span class="opt-text">I need to know the audience, you tell me quickly.</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="C" data-correct="true" data-expl="Correct: “Could you tell me more about...?” is polite and complete."><span class="opt-letter">C</span><span class="opt-text">Could you tell me more about your audience?</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="D" data-correct="false" data-expl="The grammar is incorrect (“audience of you”)."><span class="opt-letter">D</span><span class="opt-text">What about audience of you, can you tell about it?</span></button>
+<div class="feedback" id="fb-q3" role="status"></div></div>
+<div class="qblock" id="q4"><p class="qtext"><span class="qn">4</span>The client says the budget is small. What is the best reply?</p>
+<button type="button" class="opt-btn" data-q="q4" data-letter="A" data-correct="false" data-expl="It rejects the client before you know the figure."><span class="opt-letter">A</span><span class="opt-text">Small is a problem, so I think we cannot work now.</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="B" data-correct="true" data-expl="Correct: it asks for a number without judging the client."><span class="opt-letter">B</span><span class="opt-text">What budget do you have in mind for this project?</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="C" data-correct="false" data-expl="“How many money” is incorrect and sounds blunt."><span class="opt-letter">C</span><span class="opt-text">How many money you have, exactly, for the work?</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="D" data-correct="false" data-expl="It sounds unprofessional and promises a poor result."><span class="opt-letter">D</span><span class="opt-text">Then I will do a small job, for small money, yes.</span></button>
+<div class="feedback" id="fb-q4" role="status"></div></div>
+<div class="qblock" id="q5"><p class="qtext"><span class="qn">5</span>How do you ask about the client's goal?</p>
+<button type="button" class="opt-btn" data-q="q5" data-letter="A" data-correct="true" data-expl="Correct: it asks for a clear, measurable picture of success."><span class="opt-letter">A</span><span class="opt-text">What does success look like for you after launch?</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="B" data-correct="false" data-expl="The wording is confusing and unnatural."><span class="opt-letter">B</span><span class="opt-text">What is the success that you want it to be for you?</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="C" data-correct="false" data-expl="It guesses instead of asking."><span class="opt-letter">C</span><span class="opt-text">You want success, I think, so we make it good.</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="D" data-correct="false" data-expl="It sounds like an order."><span class="opt-letter">D</span><span class="opt-text">Tell me the goals, all of them, in short words.</span></button>
+<div class="feedback" id="fb-q5" role="status"></div></div>
+<div class="qblock" id="q6"><p class="qtext"><span class="qn">6</span>You finish the call. Which closing is the most useful?</p>
+<button type="button" class="opt-btn" data-q="q6" data-letter="A" data-correct="false" data-expl="It has no recap and no next step."><span class="opt-letter">A</span><span class="opt-text">So, that is all, and now I think we are finished here.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="B" data-correct="false" data-expl="It is vague about what and when."><span class="opt-letter">B</span><span class="opt-text">I will send you things and then we see what is.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="C" data-correct="false" data-expl="It is friendly but gives no information."><span class="opt-letter">C</span><span class="opt-text">Many thanks, the call was good, bye bye for now.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="D" data-correct="true" data-expl="Correct: it recaps the next step and gives a date."><span class="opt-letter">D</span><span class="opt-text">Let me summarise: I will send two concepts by Friday.</span></button>
+<div class="feedback" id="fb-q6" role="status"></div></div>
+<div class="qblock" id="q7"><p class="qtext"><span class="qn">7</span>The client says, “I need it soon.” What do you ask?</p>
+<button type="button" class="opt-btn" data-q="q7" data-letter="A" data-correct="false" data-expl="It ignores the client&#x27;s need and sounds careless."><span class="opt-letter">A</span><span class="opt-text">Soon is no date, so I will work when I can do it.</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="B" data-correct="true" data-expl="Correct: it asks for a specific date in a polite way."><span class="opt-letter">B</span><span class="opt-text">Could you tell me the exact deadline, please?</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="C" data-correct="false" data-expl="It sounds rude and demanding."><span class="opt-letter">C</span><span class="opt-text">How soon is soon? You must tell me the date now.</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="D" data-correct="false" data-expl="It avoids the question and promises nothing."><span class="opt-letter">D</span><span class="opt-text">I can start tomorrow, so it will be soon, okay?</span></button>
+<div class="feedback" id="fb-q7" role="status"></div></div>
+<div class="qblock" id="q8"><p class="qtext"><span class="qn">8</span>Who approves the final design? How do you ask?</p>
+<button type="button" class="opt-btn" data-q="q8" data-letter="A" data-correct="false" data-expl="The grammar is incorrect (“that say yes”)."><span class="opt-letter">A</span><span class="opt-text">Who is the person that say yes to the design?</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="B" data-correct="false" data-expl="“Boss” sounds informal and unclear."><span class="opt-letter">B</span><span class="opt-text">Which person is the boss for the final design?</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="C" data-correct="true" data-expl="Correct: “sign off on” is the natural phrase, and the question is complete."><span class="opt-letter">C</span><span class="opt-text">Who will sign off on the final design?</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="D" data-correct="false" data-expl="The grammar is incorrect (“must to approve”)."><span class="opt-letter">D</span><span class="opt-text">Who must to approve final design in the end?</span></button>
+<div class="feedback" id="fb-q8" role="status"></div></div>
+  <div id="score-bar"><div id="score-num">0/8</div><div id="score-title"></div><div id="score-msg"></div><button type="button" class="btn" id="reset-btn">Try again</button></div>
+</section>
+</main>
+<div class="nav"><div class="wrap"><button type="button" class="btn alt" id="prev">&larr; Back</button><span class="where" id="where"></span><button type="button" class="btn" id="next">Next &rarr;</button></div></div>
+<script>
+
+(function () {
+  var panels = document.querySelectorAll(".panel");
+  var btns = document.querySelectorAll(".stepbtn");
+  var cur = 0, maxSeen = 0;
+  var names = ["Warm-up", "Listen", "Build", "Practise", "Call", "Recap", "Wrap-up", "Check"];
+  var prev = document.getElementById("prev"), next = document.getElementById("next"), where = document.getElementById("where");
+  function hideTip() { document.getElementById("tooltip").style.display = "none"; }
+  function go(i) {
+    cur = Math.max(0, Math.min(panels.length - 1, i));
+    if (cur > maxSeen) { maxSeen = cur; }
+    panels.forEach(function (p, k) { p.classList.toggle("active", k === cur); });
+    btns.forEach(function (b, k) { b.classList.toggle("active", k === cur); b.classList.toggle("done", k !== cur && k <= maxSeen); });
+    prev.disabled = cur === 0;
+    next.disabled = cur === panels.length - 1;
+    document.body.classList.toggle("compact", cur > 0);
+    document.getElementById("barfill").style.width = Math.round((cur + 1) / panels.length * 100) + "%";
+    where.textContent = "Step " + (cur + 1) + " of " + panels.length + ": " + names[cur];
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  btns.forEach(function (b, k) { b.addEventListener("click", function () { go(k); }); });
+  prev.addEventListener("click", function () { go(cur - 1); });
+  next.addEventListener("click", function () { go(cur + 1); });
+  document.addEventListener("keydown", function (e) {
+    var t = e.target && e.target.tagName;
+    if (t === "INPUT" || t === "TEXTAREA") { return; }
+    if (e.key === "ArrowRight") { go(cur + 1); }
+    if (e.key === "ArrowLeft") { go(cur - 1); }
+    if (e.key === "Escape") { hideTip(); }
+  });
+
+  var tip = document.getElementById("tooltip");
+  function showTip(el) {
+    tip.innerHTML = "";
+    var c = document.createElement("span"); c.className = "tc";
+    c.textContent = el.getAttribute("data-cat") + " · " + el.getAttribute("data-term");
+    tip.appendChild(c); tip.appendChild(document.createTextNode(el.getAttribute("data-def")));
+    tip.style.display = "block";
+    var r = el.getBoundingClientRect();
+    var top = r.top - tip.offsetHeight - 10; if (top < 8) { top = r.bottom + 10; }
+    var left = Math.max(8, Math.min(r.left + r.width / 2 - tip.offsetWidth / 2, window.innerWidth - tip.offsetWidth - 8));
+    tip.style.top = top + "px"; tip.style.left = left + "px";
+  }
+  document.querySelectorAll(".hl").forEach(function (el) {
+    el.addEventListener("mouseenter", function () { showTip(el); });
+    el.addEventListener("mouseleave", hideTip);
+    el.addEventListener("focus", function () { showTip(el); });
+    el.addEventListener("blur", hideTip);
+    el.addEventListener("click", function (e) { e.stopPropagation(); showTip(el); });
+  });
+  document.addEventListener("click", hideTip);
+
+  // warm-up
+  var WQ = ["Think of the last time a client gave you an unclear brief. What did you do?", "What questions do you always ask at the start of a new project?", "Why do you think a vague brief can cause problems later?", "How do you prepare for a first call with a new client?", "Which is harder for you, asking questions or answering them? Why?"], wi = 0;
+  var wq = document.getElementById("warm-q"), wc = document.getElementById("warm-count"), wn = document.getElementById("warm-next"), wp = document.getElementById("warm-prev");
+  function wshow() { wq.textContent = WQ[wi]; wc.textContent = "Question " + (wi + 1) + " of " + WQ.length; wp.disabled = wi === 0; wn.disabled = wi === WQ.length - 1; }
+  wn.addEventListener("click", function () { wi++; wshow(); });
+  wp.addEventListener("click", function () { wi--; wshow(); });
+  wshow();
+
+  // pronunciation chips
+  document.querySelectorAll(".chip").forEach(function (c) { c.addEventListener("click", function () { c.classList.toggle("said"); }); });
+
+  // checklists
+  function countChecks(listId, outId, bannerId) {
+    var boxes = document.querySelectorAll("#" + listId + " input");
+    var out = document.getElementById(outId), ban = bannerId ? document.getElementById(bannerId) : null;
+    function upd() {
+      var n = 0; boxes.forEach(function (b) { if (b.checked) { n++; } });
+      out.textContent = n + " of " + boxes.length + " done";
+      if (ban) { ban.classList.toggle("show", n === boxes.length); }
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", upd); });
+    upd();
+  }
+  document.querySelectorAll("[data-check]").forEach(function (el) { countChecks(el.id, el.getAttribute("data-check"), el.getAttribute("data-banner")); });
+
+  // story rounds
+  var rt = document.querySelectorAll(".rtab"), rp = document.querySelectorAll(".rpanel");
+  rt.forEach(function (t, k) { t.addEventListener("click", function () { rt.forEach(function (x, j) { x.classList.toggle("active", j === k); }); rp.forEach(function (x, j) { x.classList.toggle("active", j === k); }); }); });
+
+  // client call
+  var CALL = [{"part": 1, "line": "Hi, thanks for joining. We want to refresh our brand because it just feels old.", "hint": "Ask: Could you tell me more about what feels old to you?", "follow": "The logo is from 2008, and our website does not work well on phones. We want a fresher, friendlier look."}, {"part": 1, "line": "We want something modern, you know, like the other brands.", "hint": "Ask: When you say modern, what do you have in mind?", "follow": "Clean, bright colours and simple shapes. We do not want anything cold or too clinical."}, {"part": 1, "line": "And it should work for everyone.", "hint": "Ask: Who is the main audience, if you had to choose one?", "follow": "Mostly young families with children, living near the clinic."}, {"part": 1, "line": "Success? Well, more people, I guess.", "hint": "Ask: What does success look like for you, in numbers if possible?", "follow": "Ideally 20 percent more new patient bookings online within six months."}, {"part": 2, "line": "We need a new logo, and, um, other things.", "hint": "Ask: Could you tell me which other things? For example, ...", "follow": "The website, social media templates and printed leaflets for the waiting room."}, {"part": 2, "line": "Also, we do not have a huge budget.", "hint": "Ask: What budget do you have in mind for the project?", "follow": "About 8,000 euros in total."}, {"part": 2, "line": "And we would like it quite soon.", "hint": "Ask: Could you tell me the exact deadline?", "follow": "The new website must go live on the first of March."}, {"part": 2, "line": "Our competitors are doing some nice things.", "hint": "Ask: Which competitors do you admire, and what do you like about them?", "follow": "We like two clinics nearby: one uses bright colours, the other uses lots of real photos."}, {"part": 3, "line": "Okay, I think that is everything. Can you check that you have got it all?", "hint": "Use: Just to make sure I understand, you want ... / Let me summarise ...", "follow": "Yes, that is exactly right. Thank you for being so clear."}, {"part": 3, "line": "What happens next?", "hint": "Use: I will send ... by ..., and then you will ...", "follow": "Perfect. I will talk to my team and send the files on Monday."}], PARTS = {"1": "Part 1 · The big picture", "2": "Part 2 · Scope and limits", "3": "Part 3 · Next steps"}, CFG = {"who": "Priya, Marketing Manager", "ini": "P", "turn": "Your turn: ask a question out loud"};
+  var chat = document.getElementById("chat"), hint = document.getElementById("hint"), callNext = document.getElementById("call-next"), callFollow = document.getElementById("call-follow"), callHint = document.getElementById("call-hint"), callStart = document.getElementById("call-start"), callCount = document.getElementById("call-count"), callAgain = document.getElementById("call-again"), partbar = document.getElementById("partbar");
+  var ci = -1, followed = false;
+  function bubble(text, cls, who, initial) {
+    var d = document.createElement("div"); d.className = "bubble " + cls;
+    var a = document.createElement("div"); a.className = "avatar"; a.textContent = initial; d.appendChild(a);
+    var t = document.createElement("div"); t.className = "btext";
+    if (who) { var w = document.createElement("span"); w.className = "who"; w.textContent = who; t.appendChild(w); }
+    t.appendChild(document.createTextNode(text)); d.appendChild(t);
+    return d;
+  }
+  function yourTurn() { var y = document.createElement("div"); y.className = "yourturn"; y.textContent = "🎙 " + CFG.turn; chat.appendChild(y); return y; }
+  function turn() {
+    chat.innerHTML = ""; followed = false;
+    chat.appendChild(bubble(CALL[ci].line, "", CALL[ci].who || CFG.who, CALL[ci].ini || CFG.ini));
+    var y = yourTurn();
+    hint.style.display = "none"; hint.textContent = CALL[ci].hint;
+    partbar.textContent = PARTS[CALL[ci].part];
+    callCount.textContent = "Question " + (ci + 1) + " of " + CALL.length;
+    callFollow.disabled = false; callHint.disabled = false;
+    callNext.disabled = ci === CALL.length - 1;
+    y.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+  callStart.addEventListener("click", function () { callStart.style.display = "none"; document.getElementById("call-controls").style.display = "flex"; ci = 0; turn(); });
+  callNext.addEventListener("click", function () { ci++; turn(); });
+  callFollow.addEventListener("click", function () {
+    if (followed) { return; } followed = true; callFollow.disabled = true;
+    chat.querySelectorAll(".yourturn").forEach(function (y) { y.remove(); });
+    chat.appendChild(bubble(CALL[ci].follow, "follow", CALL[ci].who || CFG.who, CALL[ci].ini || CFG.ini));
+    yourTurn().scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+  callHint.addEventListener("click", function () { hint.style.display = hint.style.display === "block" ? "none" : "block"; });
+  callAgain.addEventListener("click", function () { chat.innerHTML = ""; ci = -1; hint.style.display = "none"; callStart.style.display = ""; document.getElementById("call-controls").style.display = "none"; callCount.textContent = ""; partbar.textContent = "Ready when you are"; });
+
+  // ask Mara
+  var ASK = [{"label": "Can you summarise what we have agreed?", "reveal": true, "bubbles": [["Can you summarise what we have agreed so far?", "", "Priya, Marketing Manager", "P"], ["Of course. We are creating a new visual identity for the clinic, aimed at young families. The first concepts are due in two weeks.", "me", "Model answer", "✓"]]}, {"label": "What do you need from us to get started?", "reveal": true, "bubbles": [["What do you need from us to get started?", "", "Priya, Marketing Manager", "P"], ["I need your current logo files, any brand guidelines and three examples of designs you like.", "me", "Model answer", "✓"]]}, {"label": "When will we see the first ideas?", "reveal": true, "bubbles": [["When will we see the first ideas?", "", "Priya, Marketing Manager", "P"], ["I will send two concepts by the end of next week, and then we will have a feedback call.", "me", "Model answer", "✓"]]}, {"label": "Could anything delay the project?", "reveal": true, "bubbles": [["Is there anything that could delay the project?", "", "Priya, Marketing Manager", "P"], ["The main risk is late feedback. If we get your comments within two days, we will stay on schedule.", "me", "Model answer", "✓"]]}];
+  var achat = document.getElementById("achat");
+  document.querySelectorAll(".askbtn").forEach(function (b, k) {
+    b.addEventListener("click", function () {
+      b.classList.add("used");
+      achat.innerHTML = "";
+      var items = ASK[k].bubbles;
+      function add(x) { achat.appendChild(bubble(x[0], x[1], x[2], x[3])); }
+      if (ASK[k].reveal) {
+        add(items[0]);
+        var yt = document.createElement("div"); yt.className = "yourturn"; yt.textContent = "\ud83c\udf99 " + CFG.turn; achat.appendChild(yt);
+        var rb = document.createElement("button"); rb.type = "button"; rb.className = "btn alt"; rb.style.alignSelf = "flex-start"; rb.textContent = "Show a model answer";
+        rb.addEventListener("click", function () { rb.remove(); yt.remove(); items.slice(1).forEach(add); });
+        achat.appendChild(rb);
+      } else { items.forEach(add); }
+    });
+  });
+
+  // quiz
+  var TIERS = [{"min": 7, "title": "Ready to Talk", "msg": "Excellent. Now do the whole conversation again and make it even more yours."}, {"min": 5, "title": "Almost There", "msg": "Good work. Review the key phrases in step 3 and try the call again."}, {"min": 0, "title": "Warm Up Again", "msg": "Go back to the model in step 2, read it aloud, then try again."}];
+  var TOTAL = document.querySelectorAll(".qblock").length;
+  var answered = {}, correct = {};
+  function showScore() {
+    var score = Object.keys(correct).filter(function (k) { return correct[k]; }).length;
+    var tier = TIERS[TIERS.length - 1];
+    for (var i = 0; i < TIERS.length; i++) { if (score >= TIERS[i].min) { tier = TIERS[i]; break; } }
+    document.getElementById("score-num").textContent = score + "/" + TOTAL;
+    document.getElementById("score-title").textContent = tier.title;
+    document.getElementById("score-msg").textContent = tier.msg;
+    document.getElementById("score-bar").classList.add("show");
+  }
+  document.querySelectorAll(".opt-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var q = btn.getAttribute("data-q");
+      if (answered[q]) { return; }
+      var ok = btn.getAttribute("data-correct") === "true";
+      answered[q] = true; correct[q] = ok;
+      var block = document.getElementById(q), fb = document.getElementById("fb-" + q), right = "";
+      block.querySelectorAll(".opt-btn").forEach(function (b) {
+        b.disabled = true;
+        if (b.getAttribute("data-correct") === "true") { b.classList.add("reveal-correct"); right = b.getAttribute("data-letter"); }
+      });
+      btn.classList.remove("reveal-correct"); btn.classList.add(ok ? "correct" : "wrong");
+      block.classList.add(ok ? "answered-correct" : "answered-wrong");
+      fb.textContent = (ok ? "✓ " : "✗ ") + btn.getAttribute("data-expl") + (ok ? "" : " The best answer is " + right + ".");
+      fb.className = "feedback show " + (ok ? "correct" : "wrong");
+      if (Object.keys(answered).length === TOTAL) { showScore(); }
+    });
+  });
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    answered = {}; correct = {};
+    document.querySelectorAll(".qblock").forEach(function (b) { b.classList.remove("answered-correct", "answered-wrong"); });
+    document.querySelectorAll(".opt-btn").forEach(function (b) { b.disabled = false; b.classList.remove("correct", "wrong", "reveal-correct"); });
+    document.querySelectorAll(".feedback").forEach(function (f) { f.className = "feedback"; f.textContent = ""; });
+    document.getElementById("score-bar").classList.remove("show");
+  });
+  go(0);
+})();
+
+</script>
+
+</body>
+</html>
