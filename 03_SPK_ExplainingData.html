@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+LESSON-META
+track: speaking_business_general
+title: "By the Numbers: Explaining Data and Audience Insights"
+module: "Module 2"
+level: "B1+ to B2"
+speaking_focus: "Describing charts, comparing results, saying numbers clearly, presenting multi-campaign findings"
+grammar_focus: "Comparing, and describing change"
+class_length: "60 minutes: Warm-up 5, Read & See 10, Language Lab 12, Speak 13, Role-play 15, Wrap-up 3, Check 2"
+theme: "The Speaking Studio: fixed design-studio identity (Swiss editorial), one-step-at-a-time layout for screen sharing"
+date: 2026-12-01
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>By the Numbers: Explaining Data and Audience Insights | The Speaking Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --ink: #17171a;
+  --paper: #f6f4ef;
+  --cream: #ebe7dd;
+  --rule: #cfc9ba;
+  --accent: #2f4bff;
+  --accent2: #ff5a36;
+  --gold: #ffc233;
+  --highlight-vocab: #fde9a6;
+  --highlight-idiom: #cfdcff;
+  --highlight-express: #ffd8c2;
+  --correct: #1f8a55;
+  --wrong: #c2402f;
+  --light-correct: #def4e8;
+  --light-wrong: #fbe2dd;
+  --font-display: 'Familjen Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Figtree', 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--paper); background-image: linear-gradient(var(--cream) 1px, transparent 1px), linear-gradient(90deg, var(--cream) 1px, transparent 1px); background-size: 48px 48px; background-position: -1px -1px; color: var(--ink); font-family: var(--font-body); font-size: 1.3rem; line-height: 1.6; padding-bottom: 7rem; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+.top { background: var(--ink); color: var(--paper); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 0.9rem; padding-bottom: 0.9rem; }
+.brand { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; font-size: 1.1rem; display: flex; align-items: center; gap: 0.6rem; }
+.brand i { display: inline-block; width: 14px; height: 14px; background: var(--accent2); border-radius: 50%; box-shadow: 18px 0 0 var(--accent), 36px 0 0 var(--gold); margin-right: 38px; }
+.brand b { color: var(--gold); }
+.meta { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #c9c5b8; }
+
+.hero { position: relative; padding: 1.4rem 0 1rem; overflow: hidden; }
+.hero .copy { position: relative; z-index: 2; max-width: 760px; }
+.eyebrow { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 4.4vw, 3.1rem); line-height: 1.04; letter-spacing: -0.025em; }
+h1 span { color: var(--accent2); }
+.goal { margin-top: 0.6rem; font-size: 1.15rem; color: #3c3c42; max-width: 640px; }
+.poster { position: absolute; right: 12px; top: 6px; width: 300px; height: 300px; z-index: 1; transform: scale(0.62); transform-origin: top right; }
+.poster b { position: absolute; display: block; }
+.poster .c1 { width: 190px; height: 190px; border-radius: 50%; background: var(--accent); right: 0; top: 0; }
+.poster .c2 { width: 130px; height: 130px; background: var(--accent2); right: 120px; top: 130px; }
+.poster .c3 { width: 0; height: 0; border-left: 70px solid transparent; border-right: 70px solid transparent; border-bottom: 120px solid var(--gold); right: 10px; top: 170px; }
+.poster .c4 { width: 90px; height: 90px; border-radius: 50%; border: 14px solid var(--ink); right: 150px; top: 10px; }
+
+.mapcard { background: #fff; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--ink); margin: 0 0 2rem; display: grid; grid-template-columns: repeat(8, 1fr); }
+.mapcard div { padding: 0.8rem 0.7rem; border-left: 3px solid var(--ink); text-align: center; }
+.mapcard div:first-child { border-left: none; }
+.mapcard .mn { font-family: var(--font-mono); font-size: 0.7rem; color: var(--accent2); }
+.mapcard .mt { font-family: var(--font-display); font-weight: 700; font-size: 1rem; line-height: 1.2; }
+.mapcard .mm { font-family: var(--font-mono); font-size: 0.78rem; color: #5b5b62; }
+
+.steps { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 3px solid var(--ink); }
+.steps ol { list-style: none; display: flex; max-width: 1100px; margin: 0 auto; }
+.steps li { flex: 1; }
+.stepbtn { width: 100%; border: none; background: transparent; cursor: pointer; font-family: var(--font-display); font-size: 1rem; font-weight: 600; padding: 0.7rem 0.2rem 0.6rem; color: #5b5b62; display: flex; flex-direction: column; align-items: center; gap: 0.05rem; }
+.stepbtn .n { font-family: var(--font-mono); font-size: 0.7rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: 2px solid currentColor; display: inline-flex; align-items: center; justify-content: center; }
+.stepbtn.done { color: var(--ink); }
+.stepbtn.done .n { background: var(--ink); color: var(--gold); border-color: var(--ink); }
+.stepbtn.active { color: var(--accent); }
+.stepbtn.active .n { background: var(--accent); color: #fff; border-color: var(--accent); }
+#bar { height: 6px; background: var(--cream); }
+#barfill { height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.4s ease; }
+button:focus-visible, summary:focus-visible, .hl:focus-visible, input:focus-visible { outline: 3px solid var(--accent2); outline-offset: 2px; }
+
+.panel { display: none; padding: 1.4rem 0 1rem; }
+.panel.active { display: block; animation: fade 0.3s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.stephead { display: flex; align-items: flex-end; gap: 1.4rem; margin-bottom: 1rem; }
+.bignum { font-family: var(--font-display); font-weight: 700; font-size: clamp(4rem, 8vw, 6rem); line-height: 0.8; color: transparent; -webkit-text-stroke: 3px var(--ink); letter-spacing: -0.04em; }
+.stephead .kicker { margin-bottom: 0.5rem; }
+.kicker { display: inline-flex; gap: 0.7rem; align-items: center; font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--ink); color: var(--gold); padding: 0.25rem 0.7rem; }
+.kicker em { font-style: normal; color: #fff; opacity: 0.8; }
+h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.08; letter-spacing: -0.015em; }
+h2::after { content: ""; display: block; width: 72px; height: 8px; background: var(--accent2); margin-top: 0.6rem; }
+.lead { font-size: 1.2rem; color: #3c3c42; margin-bottom: 1.4rem; max-width: 840px; }
+.card { background: #fff; border: 3px solid var(--ink); padding: 1.3rem 1.5rem; margin-bottom: 1.3rem; box-shadow: 8px 8px 0 var(--cream); }
+.bigq { font-family: var(--font-display); font-size: clamp(1.6rem, 3.6vw, 2.5rem); font-weight: 600; line-height: 1.2; }
+.qcard { border-left: 14px solid var(--accent); min-height: 150px; display: flex; align-items: center; }
+.btn { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; background: var(--ink); color: #fff; border: 3px solid var(--ink); padding: 0.7rem 1.4rem; cursor: pointer; transition: transform 0.1s; }
+.btn:hover { background: var(--accent); border-color: var(--accent); }
+.btn:active { transform: translateY(2px); }
+.btn.alt { background: #fff; color: var(--ink); }
+.btn.alt:hover { background: var(--cream); color: var(--ink); border-color: var(--ink); }
+.btn:disabled { opacity: 0.35; cursor: default; }
+.row { display: flex; gap: 0.8rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.counter { font-family: var(--font-mono); font-size: 0.85rem; color: #5b5b62; }
+.sub { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; margin: 2.2rem 0 0.8rem; display: flex; align-items: center; gap: 0.7rem; }
+.sub::before { content: attr(data-n); font-family: var(--font-mono); font-size: 0.8rem; background: var(--accent2); color: #fff; padding: 0.2rem 0.55rem; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 1.1rem; font-size: 0.95rem; margin-bottom: 1.2rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.sw { width: 18px; height: 18px; border: 2px solid var(--ink); display: inline-block; }
+.script .line { display: grid; grid-template-columns: 170px 1fr; gap: 1.2rem; padding: 1rem 0; border-top: 2px dashed var(--rule); }
+.script .line:first-child { border-top: none; }
+.lbl { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: #fff; background: var(--accent2); align-self: start; padding: 0.3rem 0.6rem; margin-top: 0.3rem; text-align: center; }
+.line:nth-child(2) .lbl { background: var(--accent); } .line:nth-child(3) .lbl { background: var(--ink); } .line:nth-child(4) .lbl { background: var(--correct); }
+.line p { font-size: 1.35rem; line-height: 1.7; }
+.short { background: var(--ink); color: #fff; border-color: var(--ink); box-shadow: 8px 8px 0 var(--accent); }
+.short .tagline { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.4rem; }
+.short p { font-size: 1.35rem; }
+.hl { padding: 0.05em 0.25em; font-weight: 700; cursor: help; border-bottom: 3px solid var(--ink); color: var(--ink); }
+.hl-v { background: var(--highlight-vocab); } .hl-i { background: var(--highlight-idiom); } .hl-e { background: var(--highlight-express); }
+#tooltip { position: fixed; display: none; z-index: 999; max-width: 340px; pointer-events: none; background: var(--ink); color: #fff; font-size: 1rem; line-height: 1.4; padding: 0.75rem 1rem; box-shadow: 0 6px 18px rgba(0,0,0,0.3); border-top: 4px solid var(--gold); }
+#tooltip .tc { display: block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.25rem; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+.chip { background: #fff; border: 3px solid var(--ink); padding: 0.55rem 1.1rem; text-align: center; cursor: pointer; font-family: inherit; color: var(--ink); min-width: 150px; transition: background 0.15s; position: relative; }
+.chip b { display: block; font-family: var(--font-display); font-size: 1.35rem; letter-spacing: 0.04em; font-weight: 600; }
+.chip b u { text-decoration: none; color: var(--accent2); font-weight: 800; }
+.chip small { font-family: var(--font-mono); font-size: 0.72rem; color: #5b5b62; }
+.chip.said { background: var(--light-correct); border-color: var(--correct); }
+.chip.said::after { content: "\2713"; position: absolute; top: 2px; right: 8px; color: var(--correct); font-weight: 800; }
+.frame, .qf { padding: 1rem 0; border-top: 2px dashed var(--rule); }
+.frame:first-child, .qf:first-child { border-top: none; }
+.frame .f { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; line-height: 1.35; }
+.qf .f { font-size: 1.25rem; font-weight: 600; }
+.reveal { margin-top: 0.5rem; }
+.reveal summary { cursor: pointer; display: inline-block; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 600; color: var(--accent); padding: 0.2rem 0; }
+.reveal .ans { margin-top: 0.4rem; padding: 0.7rem 1rem; background: var(--highlight-vocab); font-size: 1.2rem; border-left: 6px solid var(--gold); }
+.vgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.vcard { background: #fff; border: 3px solid var(--ink); border-top-width: 10px; padding: 0.9rem 1.1rem; }
+.vcard.v { border-top-color: var(--gold); } .vcard.i { border-top-color: var(--accent); } .vcard.e { border-top-color: var(--accent2); }
+.vt { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; }
+.vp { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; color: #5b5b62; margin-bottom: 0.3rem; }
+.vd { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.vx { font-size: 1.02rem; font-style: italic; color: #3c3c42; }
+.group { font-family: var(--font-display); font-size: 1.25rem; margin: 1.4rem 0 0.7rem; }
+.checklist { list-style: none; }
+.checklist li { margin-bottom: 0.8rem; }
+.checklist label { display: flex; gap: 0.9rem; align-items: flex-start; cursor: pointer; font-size: 1.25rem; }
+.checklist input { appearance: none; -webkit-appearance: none; width: 1.8rem; height: 1.8rem; border: 3px solid var(--ink); background: #fff; margin-top: 0.1rem; flex: 0 0 auto; display: grid; place-content: center; cursor: pointer; }
+.checklist input::after { content: "\2713"; font-weight: 800; color: #fff; transform: scale(0); transition: transform 0.12s; }
+.checklist input:checked { background: var(--accent); border-color: var(--accent); }
+.checklist input:checked::after { transform: scale(1); }
+.checklist .s { display: block; font-size: 0.95rem; color: #5b5b62; font-family: var(--font-mono); }
+.banner { display: none; background: var(--correct); color: #fff; font-family: var(--font-display); font-weight: 700; padding: 0.7rem 1.2rem; margin-top: 0.8rem; font-size: 1.15rem; }
+.banner.show { display: block; animation: fade 0.3s ease; }
+.rtabs { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.rtab { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; background: #fff; border: 3px solid var(--ink); padding: 0.6rem 1.2rem; cursor: pointer; color: var(--ink); }
+.rtab small { display: block; font-family: var(--font-mono); font-size: 0.7rem; font-weight: 500; opacity: 0.7; }
+.rtab.active { background: var(--ink); color: var(--gold); }
+.rpanel { display: none; } .rpanel.active { display: block; animation: fade 0.25s ease; }
+.rprompt { font-family: var(--font-display); font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 600; line-height: 1.2; margin-bottom: 1rem; }
+
+.win { border: 3px solid var(--ink); background: #fff; box-shadow: 8px 8px 0 var(--ink); margin-bottom: 1rem; }
+.winbar { display: flex; align-items: center; gap: 0.5rem; background: var(--ink); color: #fff; padding: 0.55rem 1rem; font-family: var(--font-mono); font-size: 0.8rem; }
+.winbar i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+.winbar i:nth-child(1) { background: var(--accent2); } .winbar i:nth-child(2) { background: var(--gold); } .winbar i:nth-child(3) { background: #3ddc84; }
+.winbar span { margin-left: auto; display: flex; align-items: center; gap: 0.4rem; }
+.winbar span::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: #3ddc84; }
+.winbody { padding: 1.2rem 1.4rem; min-height: 230px; background: var(--paper); }
+.partbar { font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.8rem; }
+.chat { display: flex; flex-direction: column; gap: 1rem; }
+.bubble { display: flex; gap: 0.9rem; align-items: flex-start; }
+.avatar { flex: 0 0 auto; width: 54px; height: 54px; border-radius: 50%; background: var(--accent2); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; border: 3px solid var(--ink); }
+.btext { background: #fff; border: 3px solid var(--ink); padding: 0.9rem 1.2rem; font-size: 1.35rem; line-height: 1.5; max-width: 88%; position: relative; }
+.btext .who { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent2); display: block; margin-bottom: 0.2rem; }
+.bubble.follow .btext { background: var(--highlight-idiom); }
+.bubble.me { flex-direction: row-reverse; } .bubble.me .avatar { background: var(--accent); }
+.bubble.me .btext { background: var(--highlight-vocab); }
+.yourturn { align-self: flex-end; font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; background: var(--accent); color: #fff; padding: 0.5rem 1rem; display: flex; gap: 0.5rem; align-items: center; animation: pulse 1.8s ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(47,75,255,0.5); } 50% { box-shadow: 0 0 0 10px rgba(47,75,255,0); } }
+.hintbox { background: var(--highlight-vocab); border: 3px dashed var(--ink); padding: 0.8rem 1.1rem; font-size: 1.15rem; margin-bottom: 1rem; display: none; }
+.askgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.8rem; margin-bottom: 1rem; }
+.askbtn { text-align: left; background: #fff; border: 3px solid var(--ink); padding: 0.9rem 1.1rem; font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; cursor: pointer; color: var(--ink); }
+.askbtn:hover { background: var(--cream); }
+.askbtn.used { background: var(--light-correct); border-color: var(--correct); }
+.goals { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.goal-btn { font-family: var(--font-display); font-weight: 600; font-size: 1.1rem; background: #fff; border: 3px solid var(--ink); padding: 0.6rem 1.1rem; cursor: pointer; color: var(--ink); }
+.goal-btn.on { background: var(--accent2); border-color: var(--accent2); color: #fff; }
+.qblock { background: #fff; border: 3px solid var(--ink); padding: 1.1rem 1.3rem; margin-bottom: 1.1rem; }
+.qblock.answered-correct { border-color: var(--correct); } .qblock.answered-wrong { border-color: var(--wrong); }
+.qtext { font-weight: 700; font-size: 1.25rem; margin-bottom: 0.8rem; display: flex; gap: 0.8rem; }
+.qn { font-family: var(--font-mono); background: var(--ink); color: var(--gold); width: 2rem; height: 2rem; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; font-size: 0.9rem; }
+.opt-btn { display: flex; gap: 0.8rem; align-items: baseline; width: 100%; text-align: left; cursor: pointer; padding: 0.7rem 1rem; margin-bottom: 0.55rem; background: var(--paper); border: 2px solid var(--rule); font-family: var(--font-body); font-size: 1.12rem; color: inherit; }
+.opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #fff; }
+.opt-letter { font-family: var(--font-mono); font-weight: 700; }
+.opt-btn:disabled { cursor: default; }
+.opt-btn.correct { background: var(--light-correct); border-color: var(--correct); font-weight: 700; }
+.opt-btn.wrong { background: var(--light-wrong); border-color: var(--wrong); font-weight: 700; }
+.opt-btn.reveal-correct { background: var(--light-correct); border-color: var(--correct); }
+.feedback { display: none; margin-top: 0.5rem; padding: 0.7rem 1rem; font-size: 1.05rem; }
+.feedback.show { display: block; } .feedback.correct { background: var(--light-correct); } .feedback.wrong { background: var(--light-wrong); }
+#score-bar { display: none; text-align: center; background: var(--ink); color: #fff; padding: 1.6rem; margin-top: 1.4rem; border-top: 8px solid var(--gold); }
+#score-bar.show { display: block; }
+#score-num { font-family: var(--font-display); font-size: 3.4rem; color: var(--gold); line-height: 1.1; }
+#score-title { font-family: var(--font-display); font-size: 1.6rem; }
+#score-msg { margin: 0.4rem 0 1rem; font-size: 1.05rem; color: #dcd8cb; }
+.nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: var(--paper); border-top: 3px solid var(--ink); }
+.nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-top: 0.8rem; padding-bottom: 0.8rem; gap: 1rem; }
+.nav .where { font-family: var(--font-mono); font-size: 0.85rem; color: #5b5b62; text-align: center; }
+body.compact .hero { display: none; }
+body.compact .top .meta { display: none; }
+@media (max-width: 900px) { .poster { display: none; } .mapcard { grid-template-columns: repeat(4, 1fr); } .mapcard div:nth-child(5) { border-left: none; } .mapcard div:nth-child(n+5) { border-top: 3px solid var(--ink); } }
+@media (max-width: 600px) {
+  body { font-size: 1.1rem; }
+  .wrap { padding: 0 16px; }
+  .stepbtn { font-size: 0.6rem; } .stepbtn .n { width: 1.4rem; height: 1.4rem; font-size: 0.6rem; }
+  .script .line { grid-template-columns: 1fr; gap: 0.2rem; }
+  .btext { max-width: 100%; }
+  .bignum { font-size: 3.5rem; -webkit-text-stroke-width: 2px; }
+  .nav .where { display: none; }
+  .brand i { display: none; }
+}
+
+
+.fig { background: #fff; border: 3px solid var(--ink); margin: 0; box-shadow: 8px 8px 0 var(--cream); display: flex; flex-direction: column; }
+.fig-h { display: flex; gap: 0.6rem; align-items: center; padding: 0.6rem 0.9rem; border-bottom: 3px solid var(--ink); font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; background: var(--paper); line-height: 1.2; }
+.fig-tag { font-family: var(--font-mono); background: var(--ink); color: var(--gold); padding: 0.1rem 0.5rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; flex: 0 0 auto; }
+.fig-b { padding: 0.8rem 0.9rem 0.5rem; flex: 1; overflow-x: auto; }
+.fig figcaption { font-family: var(--font-mono); font-size: 0.75rem; color: #5b5b62; padding: 0 0.9rem 0.7rem; line-height: 1.4; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(440px, 1fr)); gap: 1.3rem; margin: 0.4rem 0 1.4rem; }
+svg { display: block; max-width: 100%; }
+svg text { font-family: var(--font-body); }
+.sl { font-size: 16px; fill: var(--ink); font-weight: 600; }
+.sv { font-size: 16px; fill: var(--ink); font-family: var(--font-mono); font-weight: 700; }
+.sv2 { font-size: 14px; fill: var(--ink); font-family: var(--font-mono); font-weight: 700; }
+.sa { font-size: 13px; fill: #5b5b62; font-family: var(--font-mono); }
+.sb { font-size: 13px; fill: var(--accent2); font-family: var(--font-mono); font-weight: 700; }
+.donutwrap { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; justify-content: center; }
+.dleg { list-style: none; font-size: 1rem; }
+.dleg li { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.3rem; }
+.dleg i { width: 16px; height: 16px; border: 2px solid var(--ink); display: inline-block; }
+.dleg b { font-family: var(--font-mono); margin-left: auto; padding-left: 0.8rem; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 0.7rem; }
+.kpi { border: 3px solid var(--ink); background: var(--paper); padding: 0.5rem 0.75rem; }
+.kpi b { display: block; font-family: var(--font-display); font-size: 1.8rem; line-height: 1.1; color: var(--accent); }
+.kpi span { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.06em; color: #5b5b62; line-height: 1.2; display: block; }
+table.data { width: 100%; border-collapse: collapse; font-size: 1.02rem; }
+table.data th { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; text-align: left; background: var(--ink); color: var(--gold); padding: 0.5rem 0.65rem; }
+table.data td { padding: 0.5rem 0.65rem; border-bottom: 2px solid var(--cream); }
+table.data tr:last-child td { border-bottom: none; }
+table.data td.num { font-family: var(--font-mono); font-weight: 700; }
+table.data td.hi { background: var(--highlight-vocab); }
+table.data td.bad { background: var(--light-wrong); font-weight: 700; }
+.kanban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; }
+.kcol { background: var(--paper); border: 2px solid var(--ink); border-top-width: 8px; padding: 0.5rem; }
+.kcol h4 { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.4rem; }
+.kcard { background: #fff; border: 2px solid var(--ink); padding: 0.4rem 0.55rem; margin-bottom: 0.4rem; font-size: 0.95rem; line-height: 1.3; }
+.k-done { border-top-color: var(--correct); } .k-prog { border-top-color: var(--gold); } .k-block { border-top-color: var(--wrong); }
+.flow { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+.fstep { flex: 1 1 130px; border: 3px solid var(--ink); background: var(--paper); padding: 0.6rem 0.7rem; position: relative; }
+.fstep .fn { font-family: var(--font-mono); background: var(--accent2); color: #fff; font-size: 0.72rem; padding: 0.1rem 0.45rem; display: inline-block; margin-bottom: 0.3rem; }
+.fstep b { display: block; font-family: var(--font-display); font-size: 1.05rem; line-height: 1.2; }
+.fstep .fd { font-size: 0.9rem; color: #3c3c42; line-height: 1.3; display: block; margin-top: 0.2rem; }
+.fstep:not(:last-child)::after { content: "\2192"; position: absolute; right: -0.95rem; top: 50%; transform: translateY(-50%); font-weight: 800; font-size: 1.2rem; z-index: 2; color: var(--ink); }
+.tl { list-style: none; border-left: 4px solid var(--ink); margin-left: 0.5rem; padding-left: 1.5rem; }
+.tl li { position: relative; margin-bottom: 0.75rem; font-size: 1rem; line-height: 1.35; }
+.tl li::before { content: ""; position: absolute; left: -2.1rem; top: 0.2rem; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid var(--ink); }
+.tl li.done::before { background: var(--correct); border-color: var(--correct); }
+.tl li.next::before { background: var(--accent2); border-color: var(--accent2); }
+.tl .d { font-family: var(--font-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--accent); display: block; }
+.doc { background: #fff; border: 3px solid var(--ink); box-shadow: 8px 8px 0 var(--cream); margin-bottom: 1.2rem; }
+.dochead { background: var(--ink); color: #fff; padding: 0.7rem 1.1rem; font-family: var(--font-mono); font-size: 0.85rem; line-height: 1.7; }
+.dochead b { color: var(--gold); display: inline-block; width: 5.5rem; font-weight: 500; }
+.docbody { padding: 1.2rem 1.5rem 0.4rem; }
+.docbody p { font-size: 1.25rem; line-height: 1.75; margin-bottom: 1rem; }
+.arttitle { font-family: var(--font-display); font-size: 1.8rem; font-weight: 700; line-height: 1.15; margin-bottom: 0.8rem; letter-spacing: -0.01em; }
+.thread { padding: 1rem 1.3rem 0.4rem; }
+.msg { display: flex; gap: 0.8rem; margin-bottom: 1rem; }
+.msg .av { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%; border: 3px solid var(--ink); color: #fff; font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; }
+.msg .mt { background: var(--paper); border: 2px solid var(--ink); padding: 0.55rem 0.9rem; font-size: 1.2rem; line-height: 1.55; flex: 1; }
+.msg .mn { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent2); display: block; margin-bottom: 0.15rem; }
+.msg .mn em { font-style: normal; color: #5b5b62; margin-left: 0.5rem; }
+.gcompare { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; margin-bottom: 1.1rem; }
+.gcard { border: 3px solid var(--ink); background: #fff; padding: 0.9rem 1.2rem; border-top-width: 10px; }
+.gcard.a { border-top-color: var(--accent); } .gcard.b { border-top-color: var(--accent2); }
+.gcard h4 { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.2; }
+.gcard .rule { margin: 0.3rem 0 0.6rem; font-size: 1.05rem; }
+.signals { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+.signals span { font-family: var(--font-mono); font-size: 0.78rem; background: var(--cream); padding: 0.1rem 0.5rem; border: 1px solid var(--rule); }
+.gcard .ex { font-style: italic; font-size: 1.05rem; margin-bottom: 0.25rem; }
+.formula { background: var(--ink); color: #fff; font-family: var(--font-mono); padding: 0.8rem 1.1rem; font-size: 1rem; line-height: 1.9; margin-bottom: 1.1rem; }
+.formula b { color: var(--gold); font-weight: 700; }
+.gnote { background: var(--highlight-vocab); border-left: 8px solid var(--gold); padding: 0.7rem 1rem; font-size: 1.1rem; margin-bottom: 1.1rem; }
+.sound { background: #fff; border: 3px solid var(--ink); padding: 1rem 1.2rem 1.2rem; margin-top: 1.4rem; }
+.sound h4 { font-family: var(--font-display); font-size: 1.3rem; margin-bottom: 0.2rem; }
+.sound p { margin-bottom: 0.8rem; font-size: 1.1rem; }
+.lines .chip { min-width: 0; text-align: left; flex: 1 1 280px; padding-right: 2rem; }
+.lines .chip b { font-family: var(--font-body); font-weight: 500; font-size: 1.15rem; letter-spacing: 0; }
+.fu { margin-top: 0.7rem; font-size: 1.3rem; border-left: 8px solid var(--accent2); padding: 0.55rem 1rem; background: #fff; border-top: 2px solid var(--ink); border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); animation: fade 0.3s ease; }
+.fu small { display: block; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent2); }
+.tryrow { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1.2rem; }
+.tryrow b { font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; }
+.tryrow span { background: var(--highlight-express); border: 2px solid var(--ink); padding: 0.15rem 0.7rem; font-size: 1rem; font-weight: 600; }
+.rp-grid > * { min-width: 0; }
+.rp-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; align-items: start; }
+.rp-left .fig { margin-bottom: 1.2rem; }
+.rp-right { position: sticky; top: 100px; }
+.rp-right .btext { font-size: 1.2rem; max-width: 100%; }
+.rp-right .winbody { min-height: 200px; }
+.roles { background: var(--ink); color: #fff; padding: 0.9rem 1.2rem; margin-bottom: 1.2rem; font-size: 1.05rem; line-height: 1.5; border-top: 8px solid var(--gold); }
+.roles b { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); display: inline-block; width: 5.2rem; font-weight: 500; }
+.legend-note { font-size: 1rem; color: #3c3c42; }
+@media (max-width: 900px) { .rp-grid, .gcompare { grid-template-columns: minmax(0, 1fr); } .rp-right { position: static; } .kanban { grid-template-columns: 1fr; } .fstep:not(:last-child)::after { display: none; } }
+@media (max-width: 600px) { .docbody { padding: 1rem 1rem 0.3rem; } .docbody p { font-size: 1.1rem; } .figs { grid-template-columns: 1fr; } .msg .mt { font-size: 1.05rem; } }
+
+</style>
+</head>
+<body>
+
+<div id="tooltip" role="tooltip"></div>
+<div class="top"><div class="wrap"><span class="brand"><i></i>The Speaking <b>Studio</b></span><span class="meta">Module 2 &middot; Lesson 03 &middot; B1+ to B2 &middot; 60 min</span></div></div>
+<header class="wrap hero">
+  <div class="poster" aria-hidden="true"><b class="c1"></b><b class="c2"></b><b class="c3"></b><b class="c4"></b></div>
+  <div class="copy">
+    <p class="eyebrow">Presenting data</p>
+    <h1>By the Numbers: <span>Explaining Data and Audience Insights</span></h1>
+    <p class="goal">By the end of this hour you will describe charts, compare results, say numbers clearly and present the findings of a multi-campaign study to a client.</p>
+  </div>
+</header>
+<nav class="steps" aria-label="Lesson steps"><ol><li><button type="button" class="stepbtn"><span class="n">1</span>Warm-up</button></li><li><button type="button" class="stepbtn"><span class="n">2</span>Read &amp; See</button></li><li><button type="button" class="stepbtn"><span class="n">3</span>Language Lab</button></li><li><button type="button" class="stepbtn"><span class="n">4</span>Speak</button></li><li><button type="button" class="stepbtn"><span class="n">5</span>Role-play</button></li><li><button type="button" class="stepbtn"><span class="n">6</span>Wrap-up</button></li><li><button type="button" class="stepbtn"><span class="n">7</span>Check</button></li></ol><div id="bar"><div id="barfill"></div></div></nav>
+<main class="wrap">
+
+<section class="panel" id="p1">
+  <div class="stephead"><span class="bignum">01</span><div><span class="kicker">Step 1 &middot; Warm-up <em>about 5 min</em></span><h2>Let's start talking</h2></div></div><p class="lead">Answer each question out loud. Speak for as long as you like. There is no right or wrong answer.</p>
+  <div class="card qcard"><p class="bigq" id="warm-q"></p></div>
+  <div class="row"><button type="button" class="btn alt" id="warm-prev">Previous</button><button type="button" class="btn" id="warm-next">Next question</button><span class="counter" id="warm-count"></span></div>
+</section>
+
+<section class="panel" id="p2">
+  <div class="stephead"><span class="bignum">02</span><div><span class="kicker">Step 2 &middot; Read &amp; See <em>about 10 min</em></span><h2>A mini data article</h2></div></div><p class="lead">Read the article first. Hover over, or tab to, any highlighted phrase for its meaning. Then look at the figures and answer the questions out loud.</p>
+  <h3 class="sub" data-n="A">Read</h3>
+  <div class="legend"><span><i class="sw" style="background:var(--highlight-vocab)"></i>Vocabulary</span><span><i class="sw" style="background:var(--highlight-idiom)"></i>Set phrase</span><span><i class="sw" style="background:var(--highlight-express)"></i>Useful expression</span></div>
+  <div class="doc"><div class="dochead"><div><b>Source</b>Internal insights newsletter</div><div><b>Topic</b>Audience measurement</div></div><div class="docbody"><h3 class="arttitle">What the numbers say: five campaigns, one quarter</h3><p>Last quarter, we analysed five campaigns across three platforms. The <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="sample" data-def="A smaller group of people chosen to represent a larger group.">sample</span> included 18,000 viewers, and the main <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="metric" data-def="A number used to measure performance.">metric</span> was unique reach.</p><p>Campaign C <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="stand out" data-def="To be clearly better or different from the others.">stood out</span>: it reached 3.1 million people, which is well above the <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="benchmark" data-def="A standard result used to compare other results.">benchmark</span> of 2.4 million. Campaign D was <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="in line with" data-def="Similar to what was expected or planned.">in line with</span> the benchmark, while Campaign B <span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="fell to... (fall to)" data-def="Decreased and reached a lower level.">fell to</span> 1.8 million.</p><p>During the first four weeks, weekly reach <span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="rose by... (rise by)" data-def="Increased by a certain amount.">rose by</span> 12 percent, and then it <span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="remained stable" data-def="Stayed at about the same level.">remained stable</span> for the rest of the quarter. When we <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="break down" data-def="To separate data into smaller parts, such as by age or device.">break down</span> the results by device, mobile delivers 58 percent of all reach, <span class="hl hl-e" tabindex="0" data-cat="Useful Expression" data-term="compared with..." data-def="Used to show how two things are different or similar.">compared with</span> 29 percent for smart TV.</p><p>The next step is to <span class="hl hl-i" tabindex="0" data-cat="Set Phrase" data-term="drill down" data-def="To look at data in more detail, going from a total to its parts.">drill down</span> into the age groups, because averages can hide important differences. <span class="hl hl-v" tabindex="0" data-cat="Vocabulary" data-term="frequency" data-def="The average number of times a person sees the same ad.">Frequency</span>, for example, is twice as high among viewers aged 18 to 24 as among viewers aged 45 and over.</p></div></div>
+  <h3 class="sub" data-n="B">See</h3>
+  <p class="lead">Look at the figures. Describe each one in two or three sentences. Compare, and say what changed.</p>
+  <div class="figs"><figure class="fig"><div class="fig-h"><span class="fig-tag">Fig 1</span>Reach by campaign (millions)</div><div class="fig-b"><svg viewBox="0 0 520 300" role="img" aria-label="Reach by campaign"><rect x="30.0" y="99.7" width="60.0" height="142.3" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="60.0" y="92.7">2.6M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="60.0" y="262.0">Campaign A</text><rect x="130.0" y="143.5" width="60.0" height="98.5" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="160.0" y="136.5">1.8M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="160.0" y="262.0">Campaign B</text><rect x="230.0" y="72.3" width="60.0" height="169.7" fill="var(--accent2)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="260.0" y="65.3">3.1M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="260.0" y="262.0">Campaign C</text><rect x="330.0" y="110.6" width="60.0" height="131.4" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="360.0" y="103.6">2.4M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="360.0" y="262.0">Campaign D</text><rect x="430.0" y="121.6" width="60.0" height="120.4" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="460.0" y="114.6">2.2M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="460.0" y="262.0">Campaign E</text><line x1="10" y1="242" x2="510" y2="242" stroke="var(--ink)" stroke-width="3"/><line x1="10" y1="110.6" x2="510" y2="110.6" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="7 5"/><text class="sb" text-anchor="end" x="510" y="16">- - -  Benchmark 2.4M</text></svg></div><figcaption>Example data. Unique reach in millions.</figcaption></figure><figure class="fig"><div class="fig-h"><span class="fig-tag">Fig 2</span>Weekly reach over the quarter (millions)</div><div class="fig-b"><svg viewBox="0 0 520 280" role="img" aria-label="Weekly reach"><line x1="46" y1="236.0" x2="502" y2="236.0" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="240.0">1.9</text><line x1="46" y1="166.7" x2="502" y2="166.7" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="170.7">2.1</text><line x1="46" y1="97.3" x2="502" y2="97.3" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="101.3">2.2</text><line x1="46" y1="28.0" x2="502" y2="28.0" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="32.0">2.4</text><polyline points="62.0,194.4 122.6,152.8 183.1,111.2 243.7,94.6 304.3,94.6 364.9,90.4 425.4,98.7 486.0,94.6" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linejoin="round"/><circle cx="62.0" cy="194.4" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="62.0" y="182.4">2.00</text><text class="sa" text-anchor="middle" x="62.0" y="264">W1</text><circle cx="122.6" cy="152.8" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="122.6" y="140.8">2.10</text><text class="sa" text-anchor="middle" x="122.6" y="264">W2</text><circle cx="183.1" cy="111.2" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="183.1" y="99.2">2.20</text><text class="sa" text-anchor="middle" x="183.1" y="264">W3</text><circle cx="243.7" cy="94.6" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="243.7" y="82.6">2.24</text><text class="sa" text-anchor="middle" x="243.7" y="264">W4</text><circle cx="304.3" cy="94.6" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="304.3" y="82.6">2.24</text><text class="sa" text-anchor="middle" x="304.3" y="264">W5</text><circle cx="364.9" cy="90.4" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="364.9" y="78.4">2.25</text><text class="sa" text-anchor="middle" x="364.9" y="264">W6</text><circle cx="425.4" cy="98.7" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="425.4" y="86.7">2.23</text><text class="sa" text-anchor="middle" x="425.4" y="264">W7</text><circle cx="486.0" cy="94.6" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="486.0" y="82.6">2.24</text><text class="sa" text-anchor="middle" x="486.0" y="264">W8</text></svg></div><figcaption>Example data. W1 to W8 are the weeks of the quarter.</figcaption></figure><figure class="fig"><div class="fig-h"><span class="fig-tag">Fig 3</span>Share of reach by device</div><div class="fig-b"><div class="donutwrap"><svg viewBox="0 0 210 210" width="190" role="img" aria-label="Share of reach by device"><g transform="rotate(-90 105 105)"><circle cx="105" cy="105" r="76" fill="none" stroke="var(--accent)" stroke-width="38" stroke-dasharray="276.96 200.56" stroke-dashoffset="0.00"/><circle cx="105" cy="105" r="76" fill="none" stroke="var(--accent2)" stroke-width="38" stroke-dasharray="138.48 339.04" stroke-dashoffset="-276.96"/><circle cx="105" cy="105" r="76" fill="none" stroke="var(--gold)" stroke-width="38" stroke-dasharray="62.08 415.44" stroke-dashoffset="-415.44"/></g><circle cx="105" cy="105" r="95" fill="none" stroke="var(--ink)" stroke-width="2.5"/><circle cx="105" cy="105" r="57" fill="none" stroke="var(--ink)" stroke-width="2.5"/><text x="105" y="111" text-anchor="middle" style="font-family:var(--font-display);font-weight:700;font-size:30px;fill:var(--ink)">58%</text><text class="sa" x="105" y="131" text-anchor="middle">mobile</text></svg><ul class="dleg"><li><i style="background:var(--accent)"></i>Mobile<b>58%</b></li><li><i style="background:var(--accent2)"></i>Smart TV<b>29%</b></li><li><i style="background:var(--gold)"></i>Desktop<b>13%</b></li></ul></div></div><figcaption>Example data. Percent of all reach.</figcaption></figure></div>
+  <h3 class="sub" data-n="C">Talk about it</h3>
+  <div class="card"><div class="qf"><div class="f">Which campaign stood out, and by how much?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Campaign C, with 3.1 million: about 0.7 million above the benchmark.</div></details></div><div class="qf"><div class="f">What happened to weekly reach over the quarter?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">It rose by 12 percent in the first four weeks and then remained stable.</div></details></div><div class="qf"><div class="f">Which device delivers most of the reach?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Mobile: 58 percent, compared with 29 percent for smart TV.</div></details></div><div class="qf"><div class="f">Why does the writer suggest drilling down?</div><details class="reveal"><summary>Show the answer</summary><div class="ans">Because averages can hide important differences between age groups.</div></details></div></div>
+</section>
+
+<section class="panel" id="p3">
+  <div class="stephead"><span class="bignum">03</span><div><span class="kicker">Step 3 &middot; Language Lab <em>about 12 min</em></span><h2>Language Lab: comparing and trends</h2></div></div><p class="lead">Grammar, vocabulary and pronunciation from the article. Say every answer out loud. Open an example only if you need an idea.</p>
+  <h3 class="sub" data-n="A">Comparing, and describing change</h3>
+  <p class="lead">Use comparatives and superlatives to compare. Use the right preposition to describe a change.</p>
+  <div class="gcompare"><div class="gcard a"><h4>Comparing</h4><p class="rule">Compare two things, or choose the extreme.</p><div class="signals"><span>higher than</span><span>lower than</span><span>as ... as</span><span>twice as high as</span><span>the highest</span></div><p class="ex">Campaign C is higher than the benchmark.</p><p class="ex">Mobile has the highest share of reach.</p></div><div class="gcard b"><h4>Describing change</h4><p class="rule">Choose the preposition by its job.</p><div class="signals"><span>rose BY 12%</span><span>rose TO 2.24M</span><span>FROM 2.0M TO 2.24M</span><span>stable AT 2.2M</span></div><p class="ex">Reach rose by 12 percent.</p><p class="ex">Reach rose from 2.0 to 2.24 million.</p></div></div>
+  <div class="formula">Short adjective: <strong>high</strong> → <strong>higher than</strong> → <strong>the highest</strong><br>Long adjective: <strong>significant</strong> → <strong>more significant than</strong> → <strong>the most significant</strong><br><strong>by</strong> = the size of the change  |  <strong>to</strong> = the new level  |  <strong>from</strong> = the start  |  <strong>at</strong> = a stable level</div>
+  <div class="gnote">Say <strong>higher than</strong>, not more high than. Use <strong>as ... as</strong> for equal values, and <strong>not as ... as</strong> for a lower value: Campaign A is <strong>not as high as</strong> Campaign C.</div>
+  <h3 class="sub" data-n="B">Say it: finish the sentences</h3>
+  <div class="card"><div class="frame"><div class="f">Campaign C is ______ than the benchmark.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Campaign C is much higher than the benchmark.</div></details></div><div class="frame"><div class="f">Reach rose from ______ to ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Reach rose from 2.0 million to 2.24 million.</div></details></div><div class="frame"><div class="f">Reach rose by ______ percent.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Reach rose by 12 percent.</div></details></div><div class="frame"><div class="f">Campaign B fell to ______, which is the ______ result.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Campaign B fell to 1.8 million, which is the lowest result.</div></details></div><div class="frame"><div class="f">Mobile has the ______ share, at ______ percent.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Mobile has the highest share, at 58 percent.</div></details></div><div class="frame"><div class="f">Smart TV is not as ______ as mobile.</div><details class="reveal"><summary>Show an example</summary><div class="ans">Smart TV is not as high as mobile.</div></details></div><div class="frame"><div class="f">The figure remained stable at ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">The figure remained stable at 2.2 million.</div></details></div><div class="frame"><div class="f">The difference between ______ and ______ is ______.</div><details class="reveal"><summary>Show an example</summary><div class="ans">The difference between Campaign C and Campaign B is 1.3 million.</div></details></div></div>
+  <h3 class="sub" data-n="C">Fix it</h3>
+  <p class="lead">Each sentence has a mistake. Say the correct sentence out loud, then check.</p>
+  <div class="card"><div class="qf"><div class="f">Reach rose to 12 percent last month.</div><details class="reveal"><summary>Show the correct sentence</summary><div class="ans">Reach rose by 12 percent last month.</div></details></div><div class="qf"><div class="f">Mobile is more high than smart TV.</div><details class="reveal"><summary>Show the correct sentence</summary><div class="ans">Mobile is higher than smart TV.</div></details></div><div class="qf"><div class="f">Campaign C was the most high result.</div><details class="reveal"><summary>Show the correct sentence</summary><div class="ans">Campaign C was the highest result.</div></details></div><div class="qf"><div class="f">Reach increased by 2.0 to 2.2 million.</div><details class="reveal"><summary>Show the correct sentence</summary><div class="ans">Reach increased from 2.0 to 2.2 million.</div></details></div></div>
+  <h3 class="sub" data-n="D">Vocabulary from the text</h3>
+  <details class="reveal" open><summary>Show or hide the phrase cards</summary><h3 class="group">Vocabulary</h3><div class="vgrid"><div class="vcard v"><div class="vt">sample</div><div class="vp">noun</div><div class="vd">A smaller group of people chosen to represent a larger group.</div><div class="vx">The <strong>sample</strong> included 18,000 viewers.</div></div><div class="vcard v"><div class="vt">metric</div><div class="vp">noun</div><div class="vd">A number used to measure performance.</div><div class="vx">Reach is our main <strong>metric</strong>.</div></div><div class="vcard v"><div class="vt">benchmark</div><div class="vp">noun</div><div class="vd">A standard result used to compare other results.</div><div class="vx">The result is above the <strong>benchmark</strong>.</div></div><div class="vcard v"><div class="vt">frequency</div><div class="vp">noun</div><div class="vd">The average number of times a person sees the same ad.</div><div class="vx"><strong>Frequency</strong> was 2.2 for this campaign.</div></div></div><h3 class="group">Set Phrases</h3><div class="vgrid"><div class="vcard i"><div class="vt">stand out</div><div class="vp">phrasal verb</div><div class="vd">To be clearly better or different from the others.</div><div class="vx">One campaign <strong>stood out</strong> this quarter.</div></div><div class="vcard i"><div class="vt">in line with</div><div class="vp">set phrase</div><div class="vd">Similar to what was expected or planned.</div><div class="vx">Results were <strong>in line with</strong> the forecast.</div></div><div class="vcard i"><div class="vt">break down</div><div class="vp">phrasal verb</div><div class="vd">To separate data into smaller parts, such as by age or device.</div><div class="vx">Can you <strong>break down</strong> the results by region?</div></div><div class="vcard i"><div class="vt">drill down</div><div class="vp">phrasal verb</div><div class="vd">To look at data in more detail, going from a total to its parts.</div><div class="vx">Let us <strong>drill down</strong> into the Mexico data.</div></div></div><h3 class="group">Useful Expressions</h3><div class="vgrid"><div class="vcard e"><div class="vt">fell to... (fall to)</div><div class="vp">expression</div><div class="vd">Decreased and reached a lower level.</div><div class="vx">Reach <strong>fell to</strong> 1.8 million in March.</div></div><div class="vcard e"><div class="vt">rose by... (rise by)</div><div class="vp">expression</div><div class="vd">Increased by a certain amount.</div><div class="vx">Sales <strong>rose by</strong> ten percent.</div></div><div class="vcard e"><div class="vt">remained stable</div><div class="vp">expression</div><div class="vd">Stayed at about the same level.</div><div class="vx">The audience <strong>remained stable</strong> all month.</div></div><div class="vcard e"><div class="vt">compared with...</div><div class="vp">expression</div><div class="vd">Used to show how two things are different or similar.</div><div class="vx">Mobile has 58 percent, <strong>compared with</strong> 29 percent for TV.</div></div></div></details>
+  <h3 class="sub" data-n="E">Pronunciation</h3>
+  <p class="lead">The capital letters show the strong syllable. Say each word twice, then click it to mark it as done.</p>
+  <div class="chips"><button type="button" class="chip" aria-label="percent, mark as practised"><b>per-<u>CENT</u></b><small>percent</small></button><button type="button" class="chip" aria-label="benchmark, mark as practised"><b><u>BENCH</u>-mark</b><small>benchmark</small></button><button type="button" class="chip" aria-label="metric, mark as practised"><b><u>MET</u>-ric</b><small>metric</small></button><button type="button" class="chip" aria-label="frequency, mark as practised"><b><u>FRE</u>-quen-cy</b><small>frequency</small></button><button type="button" class="chip" aria-label="sample, mark as practised"><b><u>SAM</u>-ple</b><small>sample</small></button><button type="button" class="chip" aria-label="average, mark as practised"><b><u>AV</u>-er-age</b><small>average</small></button><button type="button" class="chip" aria-label="statistics, mark as practised"><b>sta-<u>TIS</u>-tics</b><small>statistics</small></button><button type="button" class="chip" aria-label="increase (noun), mark as practised"><b><u>IN</u>-crease</b><small>increase (noun)</small></button><button type="button" class="chip" aria-label="significant, mark as practised"><b>sig-<u>NIF</u>-i-cant</b><small>significant</small></button><button type="button" class="chip" aria-label="approximately, mark as practised"><b>ap-<u>PROX</u>-i-mate-ly</b><small>approximately</small></button></div>
+  <div class="sound"><h4>Numbers: thirteen or thirty?</h4><p>In -teen numbers the stress is at the end. In -ty numbers the stress is at the start. Say each line clearly.</p><div class="chips lines"><button type="button" class="chip" aria-label="mark as practised"><b>thirTEEN and THIRty</b></button><button type="button" class="chip" aria-label="mark as practised"><b>fifTEEN and FIFty</b></button><button type="button" class="chip" aria-label="mark as practised"><b>2.4 million: two point four million</b></button><button type="button" class="chip" aria-label="mark as practised"><b>18,000: eighteen thousand</b></button><button type="button" class="chip" aria-label="mark as practised"><b>58%: fifty-eight percent</b></button></div></div>
+</section>
+
+<section class="panel" id="p4">
+  <div class="stephead"><span class="bignum">04</span><div><span class="kicker">Step 4 &middot; Speak <em>about 13 min</em></span><h2>Talk about sports and technology</h2></div></div><p class="lead">This is your space. Answer in full sentences, use numbers when you can and keep going. Click “Ask me more” when you want another question on the same topic.</p>
+  <div class="card qcard"><p class="bigq" id="talk-q"></p></div>
+  <div id="talk-fu"></div>
+  <div class="row"><button type="button" class="btn alt" id="talk-prev">Previous</button><button type="button" class="btn alt" id="talk-more">Ask me more</button><button type="button" class="btn" id="talk-next">Next question</button><span class="counter" id="talk-count"></span></div>
+  <div class="tryrow"><b>Try to use:</b><span>higher than</span><span>the highest</span><span>rose by</span><span>compared with</span><span>on average</span></div>
+</section>
+
+<section class="panel" id="p5">
+  <div class="stephead"><span class="bignum">05</span><div><span class="kicker">Step 5 &middot; Role-play <em>about 15 min</em></span><h2>Role-play: presenting results to a client</h2></div></div><p class="lead">Sofia is Head of Marketing at Nova Retail, a fictional client. Use your Data Pack to explain the study. Click Start, speak out loud, then click Next.</p>
+  <div class="rp-grid">
+    <div class="rp-left">
+      <div class="roles"><div><b>You</b>An insights analyst presenting a multi-campaign study.</div><div><b>Sofia</b>Head of Marketing at Nova Retail (fictional client).</div><div><b>Goal</b>Explain the results clearly, answer questions and recommend what to do next.</div></div>
+      <figure class="fig"><div class="fig-h"><span class="fig-tag">Chart A</span>Reach by campaign (millions)</div><div class="fig-b"><svg viewBox="0 0 520 300" role="img" aria-label="Reach by campaign"><rect x="35.0" y="98.4" width="75.0" height="143.6" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="72.5" y="91.4">2.9M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="72.5" y="262.0">Spring Sale</text><rect x="160.0" y="73.6" width="75.0" height="168.4" fill="var(--accent2)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="197.5" y="66.6">3.4M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="197.5" y="262.0">Summer</text><text class="sl" style="font-size:14px" text-anchor="middle" x="197.5" y="279.0">Launch</text><rect x="285.0" y="138.0" width="75.0" height="104.0" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="322.5" y="131.0">2.1M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="322.5" y="262.0">Back to</text><text class="sl" style="font-size:14px" text-anchor="middle" x="322.5" y="279.0">School</text><rect x="410.0" y="157.8" width="75.0" height="84.2" fill="var(--accent)" stroke="var(--ink)" stroke-width="2.5"/><text class="sv" text-anchor="middle" x="447.5" y="150.8">1.7M</text><text class="sl" style="font-size:14px" text-anchor="middle" x="447.5" y="262.0">Loyalty</text><line x1="10" y1="242" x2="510" y2="242" stroke="var(--ink)" stroke-width="3"/><line x1="10" y1="118.2" x2="510" y2="118.2" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="7 5"/><text class="sb" text-anchor="end" x="510" y="16">- - -  Benchmark 2.5M</text></svg></div><figcaption>Fictional data. Unique reach in millions.</figcaption></figure><figure class="fig"><div class="fig-h"><span class="fig-tag">Chart B</span>Weekly reach (millions)</div><div class="fig-b"><svg viewBox="0 0 520 280" role="img" aria-label="Weekly reach"><line x1="46" y1="236.0" x2="502" y2="236.0" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="240.0">1.6</text><line x1="46" y1="166.7" x2="502" y2="166.7" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="170.7">2.0</text><line x1="46" y1="97.3" x2="502" y2="97.3" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="101.3">2.5</text><line x1="46" y1="28.0" x2="502" y2="28.0" stroke="var(--cream)" stroke-width="2"/><text class="sa" text-anchor="end" x="40" y="32.0">2.9</text><polyline points="62.0,188.0 146.8,156.0 231.6,108.0 316.4,76.0 401.2,76.0 486.0,76.0" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linejoin="round"/><circle cx="62.0" cy="188.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="62.0" y="176.0">1.9</text><text class="sa" text-anchor="middle" x="62.0" y="264">W1</text><circle cx="146.8" cy="156.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="146.8" y="144.0">2.1</text><text class="sa" text-anchor="middle" x="146.8" y="264">W2</text><circle cx="231.6" cy="108.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="231.6" y="96.0">2.4</text><text class="sa" text-anchor="middle" x="231.6" y="264">W3</text><circle cx="316.4" cy="76.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="316.4" y="64.0">2.6</text><text class="sa" text-anchor="middle" x="316.4" y="264">W4</text><circle cx="401.2" cy="76.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="401.2" y="64.0">2.6</text><text class="sa" text-anchor="middle" x="401.2" y="264">W5</text><circle cx="486.0" cy="76.0" r="6" fill="#fff" stroke="var(--ink)" stroke-width="3"/><text class="sv2" text-anchor="middle" x="486.0" y="64.0">2.6</text><text class="sa" text-anchor="middle" x="486.0" y="264">W6</text></svg></div><figcaption>Fictional data. All campaigns together.</figcaption></figure><figure class="fig"><div class="fig-h"><span class="fig-tag">Chart C</span>Summer Launch: reach and frequency by age</div><div class="fig-b"><table class="data"><thead><tr><th>Age group</th><th>Reach (M)</th><th>Avg. frequency</th></tr></thead><tbody><tr><td>18 to 24</td><td class="num">0.8</td><td class="num hi">3.8</td></tr><tr><td>25 to 34</td><td class="num hi">1.3</td><td class="num">2.6</td></tr><tr><td>35 to 44</td><td class="num">0.9</td><td class="num">2.1</td></tr><tr><td>45 and over</td><td class="num">0.4</td><td class="num">1.6</td></tr></tbody></table></div><figcaption>Fictional data. Highlighted cells are the ones to talk about.</figcaption></figure><figure class="fig"><div class="fig-h"><span class="fig-tag">Chart D</span>Study details</div><div class="fig-b"><div class="kpis"><div class="kpi"><b>12,000</b><span>viewers in the sample</span></div><div class="kpi"><b>±1.8</b><span>margin of error (points)</span></div><div class="kpi"><b>4</b><span>campaigns</span></div><div class="kpi"><b>Q2</b><span>quarter</span></div></div></div><figcaption>Fictional data.</figcaption></figure>
+    </div>
+    <div class="rp-right">
+      <div class="win">
+        <div class="winbar"><i></i><i></i><i></i><span>Nova Retail · results presentation</span></div>
+        <div class="winbody"><div class="partbar" id="partbar">Ready when you are</div><div class="chat" id="chat" aria-live="polite"></div></div>
+      </div>
+      <div class="hintbox" id="hint"></div>
+      <div class="row"><button type="button" class="btn" id="call-start">Start the role-play</button></div>
+      <div class="row" id="call-controls" style="display:none"><button type="button" class="btn alt" id="call-hint">Need a hint?</button><button type="button" class="btn alt" id="call-follow">Ask me more</button><button type="button" class="btn" id="call-next">Next</button><button type="button" class="btn alt" id="call-again">Start again</button><span class="counter" id="call-count"></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="p6">
+  <div class="stephead"><span class="bignum">06</span><div><span class="kicker">Step 6 &middot; Wrap-up <em>about 3 min</em></span><h2>Say it again, better</h2></div></div><p class="lead">Tick what you did well today. Then present the headline of the study one last time, as clearly and confidently as you can.</p>
+  <div class="card"><ul class="checklist" id="check-list" data-check="check-count"><li><label><input type="checkbox"><span>I used comparatives and superlatives correctly.</span></label></li><li><label><input type="checkbox"><span>I chose the right prepositions: by, to, from and at.</span></label></li><li><label><input type="checkbox"><span>I said the numbers clearly, with the right stress.</span></label></li><li><label><input type="checkbox"><span>I used at least five phrases from the article.</span></label></li><li><label><input type="checkbox"><span>I explained what the numbers mean, not only what they are.</span></label></li><li><label><input type="checkbox"><span>I ended with a clear recommendation.</span></label></li></ul></div>
+  <p class="counter" id="check-count"></p>
+</section>
+
+<section class="panel" id="p7">
+  <div class="stephead"><span class="bignum">07</span><div><span class="kicker">Step 7 &middot; Check <em>about 2 min</em></span><h2>Quick check: choose the best answer</h2></div></div><p class="lead">Eight short questions about the language of today's lesson. Every answer comes with an explanation.</p>
+  <div class="qblock" id="q1"><p class="qtext"><span class="qn">1</span>Campaign C had 3.1 million and the benchmark was 2.4 million. Which sentence is correct?</p>
+<button type="button" class="opt-btn" data-q="q1" data-letter="A" data-correct="false" data-expl="High is a short adjective, so use higher, not more high."><span class="opt-letter">A</span><span class="opt-text">Campaign C was more high than the benchmark.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="B" data-correct="false" data-expl="Use than after a comparative, not that."><span class="opt-letter">B</span><span class="opt-text">Campaign C was higher that the benchmark.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="C" data-correct="false" data-expl="Highest is a superlative: it cannot be followed by than."><span class="opt-letter">C</span><span class="opt-text">Campaign C was highest than the benchmark.</span></button>
+<button type="button" class="opt-btn" data-q="q1" data-letter="D" data-correct="true" data-expl="Correct: short adjectives take -er and then than."><span class="opt-letter">D</span><span class="opt-text">Campaign C was higher than the benchmark.</span></button>
+<div class="feedback" id="fb-q1" role="status"></div></div>
+<div class="qblock" id="q2"><p class="qtext"><span class="qn">2</span>Reach went from 2.0 to 2.24 million over the quarter. How do you describe it?</p>
+<button type="button" class="opt-btn" data-q="q2" data-letter="A" data-correct="false" data-expl="By shows the size of the change, not the starting point."><span class="opt-letter">A</span><span class="opt-text">Reach rose by 2.0 to 2.24 million over the quarter.</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="B" data-correct="false" data-expl="At is for a stable level, not for a change."><span class="opt-letter">B</span><span class="opt-text">Reach rose at 2.0 up to 2.24 million over the quarter.</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="C" data-correct="true" data-expl="Correct: from shows the start and to shows the new level."><span class="opt-letter">C</span><span class="opt-text">Reach rose from 2.0 to 2.24 million over the quarter.</span></button>
+<button type="button" class="opt-btn" data-q="q2" data-letter="D" data-correct="false" data-expl="For is not the right preposition for a starting point."><span class="opt-letter">D</span><span class="opt-text">Reach rose for 2.0 to 2.24 million over the quarter.</span></button>
+<div class="feedback" id="fb-q2" role="status"></div></div>
+<div class="qblock" id="q3"><p class="qtext"><span class="qn">3</span>Which statement about the numbers 13 and 30 is correct?</p>
+<button type="button" class="opt-btn" data-q="q3" data-letter="A" data-correct="false" data-expl="Thirty is stressed on the first syllable."><span class="opt-letter">A</span><span class="opt-text">Thirty has the stress on the second syllable.</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="B" data-correct="true" data-expl="Correct: thirTEEN is stressed at the end, and THIRty at the start."><span class="opt-letter">B</span><span class="opt-text">Thirteen has the stress on the second syllable.</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="C" data-correct="false" data-expl="They sound different because of the stress and the final sound."><span class="opt-letter">C</span><span class="opt-text">Thirteen and thirty always sound exactly the same.</span></button>
+<button type="button" class="opt-btn" data-q="q3" data-letter="D" data-correct="false" data-expl="The stress in thirteen is at the end, not at the start."><span class="opt-letter">D</span><span class="opt-text">Thirteen has the stress on the first syllable.</span></button>
+<div class="feedback" id="fb-q3" role="status"></div></div>
+<div class="qblock" id="q4"><p class="qtext"><span class="qn">4</span>Mobile has 58 percent and smart TV has 29 percent. Which sentence is accurate?</p>
+<button type="button" class="opt-btn" data-q="q4" data-letter="A" data-correct="true" data-expl="Correct: 58 is about twice 29."><span class="opt-letter">A</span><span class="opt-text">Mobile is twice as high as smart TV.</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="B" data-correct="false" data-expl="58 divided by 29 is two, not three."><span class="opt-letter">B</span><span class="opt-text">Mobile is three times as high as smart TV.</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="C" data-correct="false" data-expl="Half would mean that mobile is smaller than TV."><span class="opt-letter">C</span><span class="opt-text">Mobile is half as high as smart TV overall.</span></button>
+<button type="button" class="opt-btn" data-q="q4" data-letter="D" data-correct="false" data-expl="Use twice as high as, not twice higher as."><span class="opt-letter">D</span><span class="opt-text">Mobile is twice higher as smart TV overall.</span></button>
+<div class="feedback" id="fb-q4" role="status"></div></div>
+<div class="qblock" id="q5"><p class="qtext"><span class="qn">5</span>The figure stayed at the same level. Which phrase fits?</p>
+<button type="button" class="opt-btn" data-q="q5" data-letter="A" data-correct="false" data-expl="By is for the size of a change."><span class="opt-letter">A</span><span class="opt-text">The figure remained stable by 2.2 million.</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="B" data-correct="true" data-expl="Correct: at is used for a stable level."><span class="opt-letter">B</span><span class="opt-text">The figure remained stable at 2.2 million.</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="C" data-correct="false" data-expl="From is for a starting point."><span class="opt-letter">C</span><span class="opt-text">The figure remained stable from 2.2 million.</span></button>
+<button type="button" class="opt-btn" data-q="q5" data-letter="D" data-correct="false" data-expl="To is for a new level after a change."><span class="opt-letter">D</span><span class="opt-text">The figure remained stable to 2.2 million.</span></button>
+<div class="feedback" id="fb-q5" role="status"></div></div>
+<div class="qblock" id="q6"><p class="qtext"><span class="qn">6</span>Which sentence describes the lowest result?</p>
+<button type="button" class="opt-btn" data-q="q6" data-letter="A" data-correct="false" data-expl="Low is short: use the lowest, not the most low."><span class="opt-letter">A</span><span class="opt-text">Campaign B had the most low reach of all five.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="B" data-correct="false" data-expl="Lower compares two things, not five."><span class="opt-letter">B</span><span class="opt-text">Campaign B had the lower reach of all five.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="C" data-correct="false" data-expl="The superlative needs the, and it goes with of all five."><span class="opt-letter">C</span><span class="opt-text">Campaign B had lowest reach from all five.</span></button>
+<button type="button" class="opt-btn" data-q="q6" data-letter="D" data-correct="true" data-expl="Correct: the lowest is the superlative of low."><span class="opt-letter">D</span><span class="opt-text">Campaign B had the lowest reach of all five.</span></button>
+<div class="feedback" id="fb-q6" role="status"></div></div>
+<div class="qblock" id="q7"><p class="qtext"><span class="qn">7</span>What does “drill down” mean?</p>
+<button type="button" class="opt-btn" data-q="q7" data-letter="A" data-correct="true" data-expl="Correct: drill down goes from the total to the details."><span class="opt-letter">A</span><span class="opt-text">Look at the data in more detail.</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="B" data-correct="false" data-expl="That describes simplifying, not drilling down."><span class="opt-letter">B</span><span class="opt-text">Reduce the amount of data in the report.</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="C" data-correct="false" data-expl="That describes repeating the presentation."><span class="opt-letter">C</span><span class="opt-text">Present the data again from the beginning.</span></button>
+<button type="button" class="opt-btn" data-q="q7" data-letter="D" data-correct="false" data-expl="That describes checking quality."><span class="opt-letter">D</span><span class="opt-text">Check that the data has no mistakes.</span></button>
+<div class="feedback" id="fb-q7" role="status"></div></div>
+<div class="qblock" id="q8"><p class="qtext"><span class="qn">8</span>Which sentence compares two values correctly?</p>
+<button type="button" class="opt-btn" data-q="q8" data-letter="A" data-correct="false" data-expl="Do not mix so and higher than."><span class="opt-letter">A</span><span class="opt-text">Campaign A is not so higher than Campaign C.</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="B" data-correct="false" data-expl="After as high, use as, not like."><span class="opt-letter">B</span><span class="opt-text">Campaign A is not as high like Campaign C.</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="C" data-correct="true" data-expl="Correct: not as ... as shows a lower value."><span class="opt-letter">C</span><span class="opt-text">Campaign A is not as high as Campaign C.</span></button>
+<button type="button" class="opt-btn" data-q="q8" data-letter="D" data-correct="false" data-expl="Use not, not no, before as high as."><span class="opt-letter">D</span><span class="opt-text">Campaign A is no as high as Campaign C.</span></button>
+<div class="feedback" id="fb-q8" role="status"></div></div>
+  <div id="score-bar"><div id="score-num">0/8</div><div id="score-title"></div><div id="score-msg"></div><button type="button" class="btn" id="reset-btn">Try again</button></div>
+</section>
+</main>
+<div class="nav"><div class="wrap"><button type="button" class="btn alt" id="prev">&larr; Back</button><span class="where" id="where"></span><button type="button" class="btn" id="next">Next &rarr;</button></div></div>
+<script>
+
+(function () {
+  var panels = document.querySelectorAll(".panel");
+  var btns = document.querySelectorAll(".stepbtn");
+  var cur = 0, maxSeen = 0;
+  var names = ["Warm-up", "Read & See", "Language Lab", "Speak", "Role-play", "Wrap-up", "Check"];
+  var prev = document.getElementById("prev"), next = document.getElementById("next"), where = document.getElementById("where");
+  function hideTip() { document.getElementById("tooltip").style.display = "none"; }
+  function go(i) {
+    cur = Math.max(0, Math.min(panels.length - 1, i));
+    if (cur > maxSeen) { maxSeen = cur; }
+    panels.forEach(function (p, k) { p.classList.toggle("active", k === cur); });
+    btns.forEach(function (b, k) { b.classList.toggle("active", k === cur); b.classList.toggle("done", k !== cur && k <= maxSeen); });
+    prev.disabled = cur === 0;
+    next.disabled = cur === panels.length - 1;
+    document.body.classList.toggle("compact", cur > 0);
+    document.getElementById("barfill").style.width = Math.round((cur + 1) / panels.length * 100) + "%";
+    where.textContent = "Step " + (cur + 1) + " of " + panels.length + ": " + names[cur];
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+  btns.forEach(function (b, k) { b.addEventListener("click", function () { go(k); }); });
+  prev.addEventListener("click", function () { go(cur - 1); });
+  next.addEventListener("click", function () { go(cur + 1); });
+  document.addEventListener("keydown", function (e) {
+    var t = e.target && e.target.tagName;
+    if (t === "INPUT" || t === "TEXTAREA") { return; }
+    if (e.key === "ArrowRight") { go(cur + 1); }
+    if (e.key === "ArrowLeft") { go(cur - 1); }
+    if (e.key === "Escape") { hideTip(); }
+  });
+
+  var tip = document.getElementById("tooltip");
+  function showTip(el) {
+    tip.innerHTML = "";
+    var c = document.createElement("span"); c.className = "tc";
+    c.textContent = el.getAttribute("data-cat") + " · " + el.getAttribute("data-term");
+    tip.appendChild(c); tip.appendChild(document.createTextNode(el.getAttribute("data-def")));
+    tip.style.display = "block";
+    var r = el.getBoundingClientRect();
+    var top = r.top - tip.offsetHeight - 10; if (top < 8) { top = r.bottom + 10; }
+    var left = Math.max(8, Math.min(r.left + r.width / 2 - tip.offsetWidth / 2, window.innerWidth - tip.offsetWidth - 8));
+    tip.style.top = top + "px"; tip.style.left = left + "px";
+  }
+  document.querySelectorAll(".hl").forEach(function (el) {
+    el.addEventListener("mouseenter", function () { showTip(el); });
+    el.addEventListener("mouseleave", hideTip);
+    el.addEventListener("focus", function () { showTip(el); });
+    el.addEventListener("blur", hideTip);
+    el.addEventListener("click", function (e) { e.stopPropagation(); showTip(el); });
+  });
+  document.addEventListener("click", hideTip);
+
+  // warm-up
+  var WQ = ["Which numbers do you look at first on a dashboard?", "How do you explain a chart to someone who does not like data?", "What is the most surprising number you have seen at work recently?", "Do you prefer charts or tables? Why?", "What makes a data presentation clear, in your opinion?"], wi = 0;
+  var wq = document.getElementById("warm-q"), wc = document.getElementById("warm-count"), wn = document.getElementById("warm-next"), wp = document.getElementById("warm-prev");
+  function wshow() { wq.textContent = WQ[wi]; wc.textContent = "Question " + (wi + 1) + " of " + WQ.length; wp.disabled = wi === 0; wn.disabled = wi === WQ.length - 1; }
+  wn.addEventListener("click", function () { wi++; wshow(); });
+  wp.addEventListener("click", function () { wi--; wshow(); });
+  wshow();
+
+  // pronunciation chips
+  document.querySelectorAll(".chip").forEach(function (c) { c.addEventListener("click", function () { c.classList.toggle("said"); }); });
+
+  // checklists
+  function countChecks(listId, outId, bannerId) {
+    var boxes = document.querySelectorAll("#" + listId + " input");
+    var out = document.getElementById(outId), ban = bannerId ? document.getElementById(bannerId) : null;
+    function upd() {
+      var n = 0; boxes.forEach(function (b) { if (b.checked) { n++; } });
+      out.textContent = n + " of " + boxes.length + " done";
+      if (ban) { ban.classList.toggle("show", n === boxes.length); }
+    }
+    boxes.forEach(function (b) { b.addEventListener("change", upd); });
+    upd();
+  }
+  document.querySelectorAll("[data-check]").forEach(function (el) { countChecks(el.id, el.getAttribute("data-check"), el.getAttribute("data-banner")); });
+
+  // story rounds
+  var rt = document.querySelectorAll(".rtab"), rp = document.querySelectorAll(".rpanel");
+  rt.forEach(function (t, k) { t.addEventListener("click", function () { rt.forEach(function (x, j) { x.classList.toggle("active", j === k); }); rp.forEach(function (x, j) { x.classList.toggle("active", j === k); }); }); });
+
+  // client call
+  var CALL = [{"part": 1, "line": "Thanks for joining. Can you start with the headline from the study?", "hint": "Use: Overall, ... / The main finding is that ...", "follow": "Which campaign performed best?"}, {"part": 1, "line": "How did the campaigns compare with the benchmark?", "hint": "Look at Chart A. Use: Summer Launch stood out, at 3.4 million, compared with a benchmark of 2.5 million.", "follow": "And which one performed worst?"}, {"part": 1, "line": "What about the weakest result?", "hint": "Use: Loyalty fell to 1.7 million, which is ... below the benchmark.", "follow": "What do you think happened?"}, {"part": 2, "line": "How did reach change over the six weeks?", "hint": "Look at Chart B. Use: Weekly reach rose from ... to ..., and then remained stable at ...", "follow": "When did it stop growing?"}, {"part": 2, "line": "How big was the sample, and can we trust the result?", "hint": "Look at Chart D. Use: The sample included 12,000 viewers, and the margin of error is ...", "follow": "That sounds fine."}, {"part": 2, "line": "Frequency looks different by age group. Can you break it down for me?", "hint": "Look at Chart C. Use: Viewers aged 18 to 24 saw the ad 3.8 times on average, compared with 1.6 for ages 45 and over.", "follow": "Is that a good or a bad thing?"}, {"part": 2, "line": "Why is frequency higher for younger viewers?", "hint": "Try: One possible reason is that ... / It may be because ...", "follow": "Interesting. Is that a problem?"}, {"part": 2, "line": "Which age group gives us the most reach?", "hint": "Look at Chart C. Use: The 25 to 34 group has the highest reach, at 1.3 million.", "follow": "Is that enough to focus on?"}, {"part": 3, "line": "So what do you recommend for the next campaign?", "hint": "Use: I would recommend ... because ... / We should focus on ...", "follow": "What about the budget?"}, {"part": 3, "line": "Thanks, that was clear. Is there anything you want to add?", "hint": "Try: One last point: ... / The next step would be to drill down into ...", "follow": "Great. Please send me the slides."}], PARTS = {"1": "Part 1 · The big picture", "2": "Part 2 · Trends and details", "3": "Part 3 · Recommendations"}, CFG = {"who": "Sofia, Head of Marketing", "ini": "S", "turn": "Your turn: answer out loud"};
+  var chat = document.getElementById("chat"), hint = document.getElementById("hint"), callNext = document.getElementById("call-next"), callFollow = document.getElementById("call-follow"), callHint = document.getElementById("call-hint"), callStart = document.getElementById("call-start"), callCount = document.getElementById("call-count"), callAgain = document.getElementById("call-again"), partbar = document.getElementById("partbar");
+  var ci = -1, followed = false;
+  function bubble(text, cls, who, initial) {
+    var d = document.createElement("div"); d.className = "bubble " + cls;
+    var a = document.createElement("div"); a.className = "avatar"; a.textContent = initial; d.appendChild(a);
+    var t = document.createElement("div"); t.className = "btext";
+    if (who) { var w = document.createElement("span"); w.className = "who"; w.textContent = who; t.appendChild(w); }
+    t.appendChild(document.createTextNode(text)); d.appendChild(t);
+    return d;
+  }
+  function yourTurn() { var y = document.createElement("div"); y.className = "yourturn"; y.textContent = "🎙 " + CFG.turn; chat.appendChild(y); return y; }
+  function turn() {
+    chat.innerHTML = ""; followed = false;
+    chat.appendChild(bubble(CALL[ci].line, "", CALL[ci].who || CFG.who, CALL[ci].ini || CFG.ini));
+    var y = yourTurn();
+    hint.style.display = "none"; hint.textContent = CALL[ci].hint;
+    partbar.textContent = PARTS[CALL[ci].part];
+    callCount.textContent = "Question " + (ci + 1) + " of " + CALL.length;
+    callFollow.disabled = false; callHint.disabled = false;
+    callNext.disabled = ci === CALL.length - 1;
+    y.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+  callStart.addEventListener("click", function () { callStart.style.display = "none"; document.getElementById("call-controls").style.display = "flex"; ci = 0; turn(); });
+  callNext.addEventListener("click", function () { ci++; turn(); });
+  callFollow.addEventListener("click", function () {
+    if (followed) { return; } followed = true; callFollow.disabled = true;
+    chat.querySelectorAll(".yourturn").forEach(function (y) { y.remove(); });
+    chat.appendChild(bubble(CALL[ci].follow, "follow", CALL[ci].who || CFG.who, CALL[ci].ini || CFG.ini));
+    yourTurn().scrollIntoView({ block: "nearest", behavior: "smooth" });
+  });
+  callHint.addEventListener("click", function () { hint.style.display = hint.style.display === "block" ? "none" : "block"; });
+  callAgain.addEventListener("click", function () { chat.innerHTML = ""; ci = -1; hint.style.display = "none"; callStart.style.display = ""; document.getElementById("call-controls").style.display = "none"; callCount.textContent = ""; partbar.textContent = "Ready when you are"; });
+
+  // ask Mara
+  var ASK = [];
+  var achat = document.getElementById("achat");
+  document.querySelectorAll(".askbtn").forEach(function (b, k) {
+    b.addEventListener("click", function () {
+      b.classList.add("used");
+      achat.innerHTML = "";
+      var items = ASK[k].bubbles;
+      function add(x) { achat.appendChild(bubble(x[0], x[1], x[2], x[3])); }
+      if (ASK[k].reveal) {
+        add(items[0]);
+        var yt = document.createElement("div"); yt.className = "yourturn"; yt.textContent = "\ud83c\udf99 " + CFG.turn; achat.appendChild(yt);
+        var rb = document.createElement("button"); rb.type = "button"; rb.className = "btn alt"; rb.style.alignSelf = "flex-start"; rb.textContent = "Show a model answer";
+        rb.addEventListener("click", function () { rb.remove(); yt.remove(); items.slice(1).forEach(add); });
+        achat.appendChild(rb);
+      } else { items.forEach(add); }
+    });
+  });
+
+  // quiz
+  var TIERS = [{"min": 7, "title": "Ready to Talk", "msg": "Excellent. Now do the whole conversation again and make it even more yours."}, {"min": 5, "title": "Almost There", "msg": "Good work. Review the key phrases in step 3 and try the call again."}, {"min": 0, "title": "Warm Up Again", "msg": "Go back to the model in step 2, read it aloud, then try again."}];
+  var TOTAL = document.querySelectorAll(".qblock").length;
+  var answered = {}, correct = {};
+  function showScore() {
+    var score = Object.keys(correct).filter(function (k) { return correct[k]; }).length;
+    var tier = TIERS[TIERS.length - 1];
+    for (var i = 0; i < TIERS.length; i++) { if (score >= TIERS[i].min) { tier = TIERS[i]; break; } }
+    document.getElementById("score-num").textContent = score + "/" + TOTAL;
+    document.getElementById("score-title").textContent = tier.title;
+    document.getElementById("score-msg").textContent = tier.msg;
+    document.getElementById("score-bar").classList.add("show");
+  }
+  document.querySelectorAll(".opt-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var q = btn.getAttribute("data-q");
+      if (answered[q]) { return; }
+      var ok = btn.getAttribute("data-correct") === "true";
+      answered[q] = true; correct[q] = ok;
+      var block = document.getElementById(q), fb = document.getElementById("fb-" + q), right = "";
+      block.querySelectorAll(".opt-btn").forEach(function (b) {
+        b.disabled = true;
+        if (b.getAttribute("data-correct") === "true") { b.classList.add("reveal-correct"); right = b.getAttribute("data-letter"); }
+      });
+      btn.classList.remove("reveal-correct"); btn.classList.add(ok ? "correct" : "wrong");
+      block.classList.add(ok ? "answered-correct" : "answered-wrong");
+      fb.textContent = (ok ? "✓ " : "✗ ") + btn.getAttribute("data-expl") + (ok ? "" : " The best answer is " + right + ".");
+      fb.className = "feedback show " + (ok ? "correct" : "wrong");
+      if (Object.keys(answered).length === TOTAL) { showScore(); }
+    });
+  });
+  document.getElementById("reset-btn").addEventListener("click", function () {
+    answered = {}; correct = {};
+    document.querySelectorAll(".qblock").forEach(function (b) { b.classList.remove("answered-correct", "answered-wrong"); });
+    document.querySelectorAll(".opt-btn").forEach(function (b) { b.disabled = false; b.classList.remove("correct", "wrong", "reveal-correct"); });
+    document.querySelectorAll(".feedback").forEach(function (f) { f.className = "feedback"; f.textContent = ""; });
+    document.getElementById("score-bar").classList.remove("show");
+  });
+
+  // talk cards
+  var TALK = [{"q": "Which sport do you follow, and what are the most impressive numbers or records in it?", "fu": ["Who is your favourite athlete or team?", "Why do you like that sport?"]}, {"q": "How many hours a day do you spend on your phone? Is that more or less than last year?", "fu": ["What do you use it for the most?", "Do you try to reduce it?"]}, {"q": "Which app do you use the most, and why?", "fu": ["What would you miss if it disappeared?", "Is there an app you deleted recently?"]}, {"q": "How has technology changed the way you work in the last five years?", "fu": ["What is better now?", "What is worse now?"]}, {"q": "Which gadget would you recommend to a friend?", "fu": ["Why is it worth the price?", "What would you compare it with?"]}, {"q": "Do you prefer watching sports live or on a screen?", "fu": ["What is the best match or event you have ever watched?", "Where do you usually watch?"]}, {"q": "What is the biggest change in how people watch video, in your opinion?", "fu": ["Do you still watch traditional TV?", "How do you think it will change next?"]}, {"q": "If you could automate one task in your life, what would it be?", "fu": ["Why that task?", "Would you trust a machine to do it?"]}], ti = 0, tshown = 0;
+  var tq = document.getElementById("talk-q"), tc = document.getElementById("talk-count"), tn = document.getElementById("talk-next"), tp = document.getElementById("talk-prev"), tm = document.getElementById("talk-more"), tf = document.getElementById("talk-fu");
+  function tshow() {
+    tq.textContent = TALK[ti].q; tf.innerHTML = ""; tshown = 0;
+    tc.textContent = "Question " + (ti + 1) + " of " + TALK.length;
+    tp.disabled = ti === 0; tn.disabled = ti === TALK.length - 1; tm.disabled = false;
+  }
+  tn.addEventListener("click", function () { ti++; tshow(); });
+  tp.addEventListener("click", function () { ti--; tshow(); });
+  tm.addEventListener("click", function () {
+    var fu = TALK[ti].fu;
+    if (tshown >= fu.length) { return; }
+    var d = document.createElement("div"); d.className = "fu";
+    var s = document.createElement("small"); s.textContent = "Follow-up " + (tshown + 1); d.appendChild(s);
+    d.appendChild(document.createTextNode(fu[tshown])); tf.appendChild(d);
+    tshown++; if (tshown >= fu.length) { tm.disabled = true; }
+  });
+  tshow();
+  go(0);
+})();
+
+</script>
+
+</body>
+</html>
